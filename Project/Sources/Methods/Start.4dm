@@ -16,6 +16,10 @@ $title := Localized string("Main_WindowTitle")
 ARRAY LONGINT($wins; 0)
 WINDOW LIST($wins)
 var $i : Integer
+var $l : Integer
+var $t : Integer
+var $r : Integer
+var $b : Integer
 For ($i; 1; Size of array($wins))
 	If (Get window title($wins{$i}) = $title)
 		GET WINDOW RECT($l; $t; $r; $b; $wins{$i})

@@ -5,6 +5,10 @@
 ARRAY LONGINT($wins; 0)
 WINDOW LIST($wins)
 var $i : Integer
+var $l : Integer
+var $l : Integer
+var $l : Integer
+var $l : Integer
 For ($i; 1; Size of array($wins))
 	If (Get window title($wins{$i}) = $title)
 		GET WINDOW RECT($l; $t; $r; $b; $wins{$i})

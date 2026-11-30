@@ -1,5 +1,9 @@
 //%attributes = {"lang":"en"} comment added and reserved by 4D.
 // Port of the FileMaker ユーザーマスタ access and the g_ログインユーザー* globals.
+property userCode : Text
+property userName : Text
+property role : Text
+
 shared singleton Class constructor()
 	This.userCode := ""
 	This.userName := ""
