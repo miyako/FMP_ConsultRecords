@@ -10,14 +10,14 @@ $report := New object()
 // --- 1. seed -------------------------------------------------------------
 SeedDatabase
 $report.counts := New object()
-$report.counts.users := ds.Users.all().length
-$report.counts.clients := ds.Clients.all().length
-$report.counts.consultations := ds.Consultations.all().length
-$report.counts.messages := ds.Messages.all().length
-$report.counts.codes := ds.Codes.all().length
-$report.counts.needs := ds.Needs.all().length
-$report.counts.responses := ds.Responses.all().length
-$report.counts.results := ds.Results.all().length
+$report.counts.users := ds.Users.getCount()
+$report.counts.clients := ds.Clients.getCount()
+$report.counts.consultations := ds.Consultations.getCount()
+$report.counts.messages := ds.Messages.getCount()
+$report.counts.codes := ds.Codes.getCount()
+$report.counts.needs := ds.Needs.getCount()
+$report.counts.responses := ds.Responses.getCount()
+$report.counts.results := ds.Results.getCount()
 
 var $expected : Object
 $expected := New object("users"; 3; "clients"; 3; "consultations"; 6; "messages"; 2; "codes"; 92; "needs"; 77; "responses"; 43; "results"; 4)
