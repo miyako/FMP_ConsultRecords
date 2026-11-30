@@ -266,11 +266,11 @@ def build_consult_list():
 # Consultation edit (detail)
 # ---------------------------------------------------------------------------
 def build_consult_edit():
-    doc = form("ConsultEdit", "ConsultEdit_WindowTitle", "detailScreen", 900, 660)
+    doc = form("ConsultEdit", "ConsultEdit_WindowTitle", "detailScreen", 900, 700)
     objs = doc["pages"][1]["objects"]
     o = objs
     y = 16
-    o.update(dict([rectangle("bg", 0, 0, 900, 660, css="panel")]))
+    o.update(dict([rectangle("bg", 0, 0, 900, 700, css="panel")]))
     # section: record basics
     o.update(dict([text("secRecord", 20, y, 860, 24, "ConsultEdit_SectionRecord", align="left", bold=True, size=13, css="section")]))
     y += 36
@@ -362,10 +362,10 @@ def build_client_list():
 # Client edit
 # ---------------------------------------------------------------------------
 def build_client_edit():
-    doc = form("ClientEdit", "ClientEdit_WindowTitle", "detailScreen", 640, 560)
+    doc = form("ClientEdit", "ClientEdit_WindowTitle", "detailScreen", 640, 600)
     objs = doc["pages"][1]["objects"]
     o = objs
-    o.update(dict([rectangle("bg", 0, 0, 640, 560, css="panel")]))
+    o.update(dict([rectangle("bg", 0, 0, 640, 600, css="panel")]))
     y = 20
     o.update(dict([text("lblID", 20, y, 140, 20, "ClientList_ColID"),
                    input("inpID", 170, y - 2, 160, 24, "Form.clientID")]))

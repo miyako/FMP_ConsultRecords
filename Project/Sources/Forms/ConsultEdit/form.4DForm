@@ -6,9 +6,9 @@
 	"windowSizingX": "fixed",
 	"windowSizingY": "fixed",
 	"windowMinWidth": 900,
-	"windowMinHeight": 660,
+	"windowMinHeight": 700,
 	"windowMaxWidth": 900,
-	"windowMaxHeight": 660,
+	"windowMaxHeight": 700,
 	"rightMargin": 0,
 	"bottomMargin": 0,
 	"events": [
@@ -28,7 +28,7 @@
 					"left": 0,
 					"top": 0,
 					"width": 900,
-					"height": 660,
+					"height": 700,
 					"class": "panel"
 				},
 				"secRecord": {

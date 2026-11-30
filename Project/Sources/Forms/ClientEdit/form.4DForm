@@ -6,9 +6,9 @@
 	"windowSizingX": "fixed",
 	"windowSizingY": "fixed",
 	"windowMinWidth": 640,
-	"windowMinHeight": 560,
+	"windowMinHeight": 600,
 	"windowMaxWidth": 640,
-	"windowMaxHeight": 560,
+	"windowMaxHeight": 600,
 	"rightMargin": 0,
 	"bottomMargin": 0,
 	"events": [
@@ -28,7 +28,7 @@
 					"left": 0,
 					"top": 0,
 					"width": 640,
-					"height": 560,
+					"height": 600,
 					"class": "panel"
 				},
 				"lblID": {
