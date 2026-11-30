@@ -65,6 +65,10 @@ def input(name, x, y, w, h, source, hint="text", placeholder=None, enterable=Tru
         "height": h,
         "enterable": enterable,
     }
+    if password:
+        # %password pseudo-font: masks input and disables the input method
+        # editor (FEP), so a CJK IME cannot intercept keystrokes
+        o["fontFamily"] = "%password"
     if placeholder:
         o["placeholder"] = placeholder
     if multiline:
@@ -214,7 +218,7 @@ def build_login():
     o.update(dict([text("lblUser", 40, 110, 100, 20, "Login_UserCode")]))
     o.update(dict([input("inpUser", 150, 108, 220, 22, "Form.userCode")]))
     o.update(dict([text("lblPass", 40, 140, 100, 20, "Login_Password")]))
-    o.update(dict([input("inpPass", 150, 138, 220, 22, "Form.password")]))
+    o.update(dict([input("inpPass", 150, 138, 220, 22, "Form.password", password=True)]))
     o.update(dict([button("btnLogin", 150, 180, 220, 26, "Login_ButtonLogin",
                           method=True, default=True)]))
     write_form("Login", doc)

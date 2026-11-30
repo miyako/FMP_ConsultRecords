@@ -89,7 +89,8 @@
 					"top": 138,
 					"width": 220,
 					"height": 22,
-					"enterable": true
+					"enterable": true,
+					"fontFamily": "%password"
 				},
 				"btnLogin": {
 					"type": "button",
