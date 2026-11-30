@@ -9,5 +9,5 @@ Case of
 		: ($event.code = On Data Change)
 		MasterListRefresh
 	: ($event.code = On Close Box)
-		CANCEL DIALOG
+		CANCEL
 End case

@@ -7,5 +7,5 @@ Case of
 		Form.searchText := ""
 		ConsultListRefresh
 	: ($event.code = On Close Box)
-		CANCEL DIALOG
+		CANCEL
 End case

@@ -3,5 +3,5 @@
 var $event : Object
 $event := FORM Event
 If ($event.code = On Clicked)
-	CANCEL DIALOG
+	CANCEL
 End if

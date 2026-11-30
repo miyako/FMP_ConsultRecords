@@ -11,5 +11,5 @@ Case of
 			NewConsultationDefaults
 		End if
 	: ($event.code = On Close Box)
-		CANCEL DIALOG
+		CANCEL
 End case

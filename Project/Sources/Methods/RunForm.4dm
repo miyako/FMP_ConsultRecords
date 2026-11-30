@@ -2,7 +2,7 @@
 // Host one non-modal form window in this worker (DIALOG with *).
 // Spawned/reused via CALL WORKER; the worker stays alive after this method
 // returns and keeps the window open until the form closes itself
-// (CANCEL DIALOG from a button or the On Close Box handler).
+// (CANCEL from a button or the On Close Box handler).
 #DECLARE($formName : Text; $params : Object; $title : Text)
 
 var $win : Integer

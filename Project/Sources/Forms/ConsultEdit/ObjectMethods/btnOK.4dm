@@ -7,6 +7,6 @@ If ($event.code = On Clicked)
 		If (Form.callerWindow # Null)
 			CALL FORM(Form.callerWindow; Formula(ConsultListRefresh))
 		End if
-		CANCEL DIALOG
+		CANCEL
 	End if
 End if
