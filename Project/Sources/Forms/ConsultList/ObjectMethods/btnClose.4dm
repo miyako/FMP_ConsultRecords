@@ -3,5 +3,5 @@
 var $event : Object
 $event := FORM Event
 If ($event.code = On Clicked)
-	CANCEL  // ends this non-modal dialog and closes its window
+	CANCEL  // ends the non-modal dialog; 4D closes its window itself
 End if
