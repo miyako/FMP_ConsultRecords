@@ -10,4 +10,6 @@ Case of
 		Else
 			NewMessageDefaults
 		End if
+	: ($event.code = On Close Box)
+		CANCEL DIALOG
 End case

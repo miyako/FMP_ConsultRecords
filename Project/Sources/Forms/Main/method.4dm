@@ -8,4 +8,6 @@ Case of
 		var $sess : Object
 		$sess := cs.UserSession.new()
 		Form.userInfo := Replace string(Replace string(Localized string("Main_User"); "{1}"; $sess.userName); "{2}"; $sess.role)
+	: ($event.code = On Close Box)
+		CANCEL DIALOG
 End case

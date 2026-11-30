@@ -52,6 +52,15 @@ FileMaker original, dates/times convert, both singleton classes behave and a
 - The FileMaker calculation `c_最終相談日` became a **maintained field**:
   `UpdateClientLastConsult.4dm` rewrites `Clients.lastConsultDate` with
   `max(Consultations.consultDate)` after every save.
+- **Window architecture**: every window is hosted non-modally
+  (`DIALOG(form; data; *)`) in its own worker — the startup method only
+  hosts the Login window in worker 1, `btnLogin` closes it and hosts Main
+  in worker 1, and every list/detail window runs in a named worker via
+  `RunForm.4dm` (`CALL WORKER("form:<name>"; ...)`). Detail forms push a
+  refresh back to their caller with
+  `CALL FORM(Form.callerWindow; Formula(<List>Refresh))` after a save
+  instead of relying on a blocking dialog return. `ALERT` remains only for
+  genuine confirmations (login failure, validation).
 - The two-level 相談ニーズ/対応 pickers are modelled as **two full
   "main - sub" pair dropdowns each**, backed by parallel label/code arrays
   built by `Lookup.needLabels()/responseLabels()` (`"main - sub"` combined

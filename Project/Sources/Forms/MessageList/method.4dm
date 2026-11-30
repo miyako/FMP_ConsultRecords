@@ -6,4 +6,6 @@ Case of
 	: ($event.code = On Load)
 		Form.searchText := ""
 		MessageListRefresh
+	: ($event.code = On Close Box)
+		CANCEL DIALOG
 End case

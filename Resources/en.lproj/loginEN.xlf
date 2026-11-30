@@ -34,6 +34,10 @@
 				<source>OK</source>
 				<target>OK</target>
 			</trans-unit>
+			<trans-unit id="AlertLoginRequired" resname="AlertLoginRequired">
+				<source>Please sign in first.</source>
+				<target>Please sign in first.</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

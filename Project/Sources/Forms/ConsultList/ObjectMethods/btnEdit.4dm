@@ -8,7 +8,6 @@ If ($event.code = On Clicked)
 		return
 	End if
 	var $params : Object
-	$params := New object("mode"; "edit"; "id"; Form.currentConsult.ID)
-	DIALOG("ConsultEdit"; $params)
-	ConsultListRefresh
+	$params := New object("mode"; "edit"; "id"; Form.currentConsult.ID; "callerWindow"; Current form window)
+	CALL WORKER("form:ConsultEdit"; "RunForm"; "ConsultEdit"; $params; Localized string("ConsultEdit_WindowTitle"))
 End if

@@ -4,7 +4,6 @@ var $event : Object
 $event := FORM Event
 If ($event.code = On Clicked)
 	var $params : Object
-	$params := New object("mode"; "new")
-	DIALOG("ConsultEdit"; $params)  // blocking: returns when the detail form closes
-	ConsultListRefresh
+	$params := New object("mode"; "new"; "callerWindow"; Current form window)
+	CALL WORKER("form:ConsultEdit"; "RunForm"; "ConsultEdit"; $params; Localized string("ConsultEdit_WindowTitle"))
 End if
