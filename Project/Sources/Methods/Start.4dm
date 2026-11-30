@@ -11,7 +11,7 @@ End if
 SeedDatabase
 
 var $title : Text
-$title := Localized string("Login_WindowTitle")
+$title := Localized string("Main_WindowTitle")
 
 ARRAY LONGINT($wins; 0)
 WINDOW LIST($wins)
@@ -26,13 +26,18 @@ End for
 
 SET MENU BAR(1)
 
+// Login gate: the login button ACCEPTs on success, CANCEL dismisses.
 var $win : Integer
 $win := Open form window("Login"; Plain form window; Horizontally centered; Vertically centered)
-SET WINDOW TITLE($title; $win)
+SET WINDOW TITLE(Localized string("Login_WindowTitle"); $win)
 
-DIALOG("Login")  // blocking; the login button ACCEPTs on success
+DIALOG("Login")
 
-If (OK = 1)  // accepted by the login button
-	return
+If (OK # 1)
+	return  // cancelled; nothing more to do (Return to Design stays in the menu)
 End if
-INVOKE ACTION(ak return to design mode)
+
+// Logged in: the Main window hosts the rest of the session.
+$win := Open form window("Main"; Plain form window; Horizontally centered; Vertically centered)
+SET WINDOW TITLE($title; $win)
+DIALOG("Main")
