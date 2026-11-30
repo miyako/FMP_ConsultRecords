@@ -493,19 +493,27 @@ def build_master_list():
 # Consultation print layout (A4 portrait, 595 x 842 pt)
 # ---------------------------------------------------------------------------
 def build_consult_print():
-    doc = form("ConsultPrint", "Print_Title", "detailPrinter", 595, 760, events=("onLoad",))
+    # A4 portrait paper is 595 x 842 pt; printers clip anything beyond the
+    # margins, so the layout must stay inside a conservative printable area:
+    # 520 x 720 leaves >=37 pt on every side of a 595-wide sheet. The white
+    # background rectangle is the visible frame, so its right/bottom edges
+    # must sit inside the printable area AND above the body marker.
+    doc = form("ConsultPrint", "Print_Title", "detailPrinter", 520, 720, events=("onLoad",))
     # print-area markers: without them the detail area is zero-height and the
-    # PDF prints blank (4dform form-concepts.md "Markers"); keep the form
-    # inside the printable area (~18pt offset, break near the paper bottom).
+    # PDF prints blank (4dform form-concepts.md "Markers"); the body marker
+    # sits 1 pt above the form bottom so the frame prints completely.
     doc["markerHeader"] = 0
-    doc["markerBody"] = 640
+    doc["markerBody"] = 719
     objs = doc["pages"][1]["objects"]
     o = objs
     # print forms must be colour-explicit: "automatic" adapts to dark mode,
     # which would print white text on a white page.
-    o.update(dict([rectangle("bg", 0, 0, 595, 760, fill="#FFFFFF")]))
-    o.update(dict([text("prtTitle", 40, 40, 515, 24, "Print_Title", align="center", bold=True, size=15)]))
-    y = 90
+    # the frame rectangle stops 4 pt above the body marker: a stroke centred
+    # on the form's last pixel would fall outside the printed area and the
+    # bottom border would vanish again
+    o.update(dict([rectangle("bg", 0, 0, 520, 716, fill="#FFFFFF")]))
+    o.update(dict([text("prtTitle", 30, 30, 460, 24, "Print_Title", align="center", bold=True, size=15)]))
+    y = 75
     fields = [
         ("prtClient", "ConsultEdit_Client"),
         ("prtDate", "ConsultEdit_Date"),
@@ -516,16 +524,16 @@ def build_consult_print():
         ("prtResult", "ConsultEdit_Result"),
     ]
     for val_name, title_id in fields:
-        o.update(dict([text("lbl" + val_name.capitalize(), 40, y, 100, 18, title_id)]))
-        o.update(dict([input(val_name, 150, y, 405, 18, "Form." + val_name,
+        o.update(dict([text("lbl" + val_name.capitalize(), 30, y, 90, 18, title_id)]))
+        o.update(dict([input(val_name, 130, y, 360, 18, "Form." + val_name,
                              hint="text", enterable=False)]))
-        y += 24
-    o.update(dict([text("lblPrtContent", 40, y, 100, 18, "ConsultEdit_Content")]))
-    o.update(dict([input("prtContent", 150, y, 405, 220, "Form.prtContent",
+        y += 22
+    o.update(dict([text("lblPrtContent", 30, y, 90, 18, "ConsultEdit_Content")]))
+    o.update(dict([input("prtContent", 130, y, 360, 240, "Form.prtContent",
                          hint="text", enterable=False, multiline=True, wordwrap=True)]))
-    y += 232
-    o.update(dict([text("lblPrtNotes", 40, y, 100, 18, "ConsultEdit_Notes")]))
-    o.update(dict([input("prtNotes", 150, y, 405, 120, "Form.prtNotes",
+    y += 252
+    o.update(dict([text("lblPrtNotes", 30, y, 90, 18, "ConsultEdit_Notes")]))
+    o.update(dict([input("prtNotes", 130, y, 360, 140, "Form.prtNotes",
                          hint="text", enterable=False, multiline=True, wordwrap=True)]))
     # force dark text on every printed object (dark-mode default text is white)
     for name, obj in o.items():
