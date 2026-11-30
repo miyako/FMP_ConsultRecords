@@ -256,7 +256,7 @@ def build_consult_list():
     o.update(dict([rectangle("bg", 0, 0, 900, 48, css="band")]))
     o.update(dict([text("lblTitle", 16, 14, 200, 22, "ConsultList_WindowTitle", align="left", bold=True, size=14, css="bandTitle")]))
     o.update(dict([input("inpSearch", 380, 12, 300, 24, "Form.searchText", placeholder="")]))
-    o.update(dict([button("btnSearch", 690, 12, 90, 24, "ConsultList_Search", method=True)]))
+    o.update(dict([button("btnSearch", 690, 12, 90, 24, "ConsultList_Search", method=True, default=True)]))
     cols = [
         dict(name="colDate", title_id="ConsultList_ColDate", dataSource="This.consultDate",
              width=90, date_format="iso8601"),
@@ -354,7 +354,7 @@ def build_client_list():
     o.update(dict([rectangle("bg", 0, 0, 820, 48, css="band")]))
     o.update(dict([text("lblTitle", 16, 14, 200, 22, "ClientList_WindowTitle", align="left", bold=True, size=14, css="bandTitle")]))
     o.update(dict([input("inpSearch", 380, 12, 240, 24, "Form.searchText")]))
-    o.update(dict([button("btnSearch", 630, 12, 90, 24, "ConsultList_Search", method=True)]))
+    o.update(dict([button("btnSearch", 630, 12, 90, 24, "ConsultList_Search", method=True, default=True)]))
     cols = [
         dict(name="colID", title_id="ClientList_ColID", dataSource="This.clientID", width=90),
         dict(name="colName", title_id="ClientList_ColName", dataSource="This.fullName", width=140),
