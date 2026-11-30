@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="menu" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="MenuItemRecords" resname="MenuItemRecords">
+				<source>Records</source>
+				<target>記録</target>
+			</trans-unit>
+			<trans-unit id="MenuItemConsultations" resname="MenuItemConsultations">
+				<source>Consultation records</source>
+				<target>相談記録</target>
+			</trans-unit>
+			<trans-unit id="MenuItemClients" resname="MenuItemClients">
+				<source>Clients</source>
+				<target>相談者</target>
+			</trans-unit>
+			<trans-unit id="MenuItemMessages" resname="MenuItemMessages">
+				<source>Handover messages</source>
+				<target>申し送り</target>
+			</trans-unit>
+			<trans-unit id="MenuItemMaster" resname="MenuItemMaster">
+				<source>Master settings</source>
+				<target>マスタ設定</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

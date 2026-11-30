@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="consult" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="ConsultList_WindowTitle" resname="ConsultList_WindowTitle">
+				<source>Consultation records</source>
+				<target>Consultation records</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_Search" resname="ConsultList_Search">
+				<source>Search</source>
+				<target>Search</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonNew" resname="ConsultList_ButtonNew">
+				<source>New</source>
+				<target>New</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonEdit" resname="ConsultList_ButtonEdit">
+				<source>Edit</source>
+				<target>Edit</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonPDF" resname="ConsultList_ButtonPDF">
+				<source>Export PDF</source>
+				<target>Export PDF</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonClose" resname="ConsultList_ButtonClose">
+				<source>Close</source>
+				<target>Close</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColDate" resname="ConsultList_ColDate">
+				<source>Date</source>
+				<target>Date</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColClient" resname="ConsultList_ColClient">
+				<source>Client</source>
+				<target>Client</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColName" resname="ConsultList_ColName">
+				<source>Name</source>
+				<target>Name</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColForm" resname="ConsultList_ColForm">
+				<source>Form</source>
+				<target>Form</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColNeeds" resname="ConsultList_ColNeeds">
+				<source>Needs</source>
+				<target>Needs</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColContent" resname="ConsultList_ColContent">
+				<source>Content</source>
+				<target>Content</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColResult" resname="ConsultList_ColResult">
+				<source>Result</source>
+				<target>Result</target>
+			</trans-unit>
+			<trans-unit id="AlertSelectRecord" resname="AlertSelectRecord">
+				<source>Select a record first.</source>
+				<target>Select a record first.</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_WindowTitle" resname="ConsultEdit_WindowTitle">
+				<source>Consultation record</source>
+				<target>Consultation record</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_SectionRecord" resname="ConsultEdit_SectionRecord">
+				<source>Consultation</source>
+				<target>Consultation</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Client" resname="ConsultEdit_Client">
+				<source>Client</source>
+				<target>Client</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Date" resname="ConsultEdit_Date">
+				<source>Date</source>
+				<target>Date</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_TimeFrom" resname="ConsultEdit_TimeFrom">
+				<source>From</source>
+				<target>From</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_TimeTo" resname="ConsultEdit_TimeTo">
+				<source>To</source>
+				<target>To</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Form" resname="ConsultEdit_Form">
+				<source>Form</source>
+				<target>Form</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Visit" resname="ConsultEdit_Visit">
+				<source>Visit</source>
+				<target>Visit</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Route" resname="ConsultEdit_Route">
+				<source>Route</source>
+				<target>Route</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Staff" resname="ConsultEdit_Staff">
+				<source>Staff</source>
+				<target>Staff</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Content" resname="ConsultEdit_Content">
+				<source>Content</source>
+				<target>Content</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Needs" resname="ConsultEdit_Needs">
+				<source>Consultation needs</source>
+				<target>Consultation needs</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_NeedsMain" resname="ConsultEdit_NeedsMain">
+				<source>Needs (main)</source>
+				<target>Needs (main)</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_NeedsSub" resname="ConsultEdit_NeedsSub">
+				<source>Needs (sub)</source>
+				<target>Needs (sub)</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Response" resname="ConsultEdit_Response">
+				<source>Response</source>
+				<target>Response</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ResponseMain" resname="ConsultEdit_ResponseMain">
+				<source>Response (main)</source>
+				<target>Response (main)</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ResponseSub" resname="ConsultEdit_ResponseSub">
+				<source>Response (sub)</source>
+				<target>Response (sub)</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Result" resname="ConsultEdit_Result">
+				<source>Result</source>
+				<target>Result</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Notes" resname="ConsultEdit_Notes">
+				<source>Notes</source>
+				<target>Notes</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ButtonOK" resname="ConsultEdit_ButtonOK">
+				<source>Save</source>
+				<target>Save</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ButtonCancel" resname="ConsultEdit_ButtonCancel">
+				<source>Cancel</source>
+				<target>Cancel</target>
+			</trans-unit>
+			<trans-unit id="AlertSelectClient" resname="AlertSelectClient">
+				<source>Select a client.</source>
+				<target>Select a client.</target>
+			</trans-unit>
+			<trans-unit id="AlertSaved" resname="AlertSaved">
+				<source>Saved.</source>
+				<target>Saved.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

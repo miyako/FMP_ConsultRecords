@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="client" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="ClientList_WindowTitle" resname="ClientList_WindowTitle">
+				<source>Clients</source>
+				<target>相談者</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColID" resname="ClientList_ColID">
+				<source>Client ID</source>
+				<target>相談者ID</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColName" resname="ClientList_ColName">
+				<source>Name</source>
+				<target>氏名</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColGender" resname="ClientList_ColGender">
+				<source>Gender</source>
+				<target>性別</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColAge" resname="ClientList_ColAge">
+				<source>Age group</source>
+				<target>年代</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColResidence" resname="ClientList_ColResidence">
+				<source>Residence</source>
+				<target>居住地</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColContact" resname="ClientList_ColContact">
+				<source>Contact</source>
+				<target>連絡先</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColLast" resname="ClientList_ColLast">
+				<source>Last visit</source>
+				<target>最終相談日</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_WindowTitle" resname="ClientEdit_WindowTitle">
+				<source>Client</source>
+				<target>相談者入力</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Name" resname="ClientEdit_Name">
+				<source>Name</source>
+				<target>氏名</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Gender" resname="ClientEdit_Gender">
+				<source>Gender</source>
+				<target>性別</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_AgeGroup" resname="ClientEdit_AgeGroup">
+				<source>Age group</source>
+				<target>年代</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Occupation" resname="ClientEdit_Occupation">
+				<source>Occupation</source>
+				<target>職業</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Residence" resname="ClientEdit_Residence">
+				<source>Residence</source>
+				<target>居住地</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Contact" resname="ClientEdit_Contact">
+				<source>Contact</source>
+				<target>連絡先</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Marital" resname="ClientEdit_Marital">
+				<source>Marital status</source>
+				<target>婚姻状況</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Family" resname="ClientEdit_Family">
+				<source>Family status</source>
+				<target>家族状況</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Urgency" resname="ClientEdit_Urgency">
+				<source>Urgency</source>
+				<target>緊急度</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Care" resname="ClientEdit_Care">
+				<source>Care notes</source>
+				<target>対応上の配慮</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Caution" resname="ClientEdit_Caution">
+				<source>Caution</source>
+				<target>注意人物</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Attention" resname="ClientEdit_Attention">
+				<source>Needs attention</source>
+				<target>要注意</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Memo" resname="ClientEdit_Memo">
+				<source>Progress memo</source>
+				<target>進捗メモ</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

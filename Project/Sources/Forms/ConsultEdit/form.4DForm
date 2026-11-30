@@ -1,0 +1,418 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 900,
+	"windowMinHeight": 660,
+	"windowMaxWidth": 900,
+	"windowMaxHeight": 660,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad",
+		"onUnload"
+	],
+	"windowTitle": ":xliff:ConsultEdit_WindowTitle",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 900,
+					"height": 660,
+					"class": "panel"
+				},
+				"secRecord": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_SectionRecord",
+					"left": 20,
+					"top": 16,
+					"width": 860,
+					"height": 24,
+					"textAlign": "left",
+					"fontWeight": "bold",
+					"fontSize": 13,
+					"class": "section"
+				},
+				"lblClient": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Client",
+					"left": 20,
+					"top": 52,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropClient": {
+					"type": "dropdown",
+					"dataSource": "Form.clientDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 50,
+					"width": 300,
+					"height": 24
+				},
+				"lblDate": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Date",
+					"left": 480,
+					"top": 52,
+					"width": 80,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"inpDate": {
+					"type": "input",
+					"dataSource": "Form.consultDate",
+					"dataSourceTypeHint": "date",
+					"left": 570,
+					"top": 50,
+					"width": 120,
+					"height": 24,
+					"enterable": true,
+					"dateFormat": "iso8601"
+				},
+				"lblTime": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_TimeFrom",
+					"left": 20,
+					"top": 84,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"inpFrom": {
+					"type": "input",
+					"dataSource": "Form.timeFrom",
+					"dataSourceTypeHint": "time",
+					"left": 150,
+					"top": 82,
+					"width": 90,
+					"height": 24,
+					"enterable": true,
+					"timeFormat": "hh_mm_ss"
+				},
+				"lblTimeTo": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_TimeTo",
+					"left": 250,
+					"top": 84,
+					"width": 30,
+					"height": 20,
+					"textAlign": "center"
+				},
+				"inpTo": {
+					"type": "input",
+					"dataSource": "Form.timeTo",
+					"dataSourceTypeHint": "time",
+					"left": 290,
+					"top": 82,
+					"width": 90,
+					"height": 24,
+					"enterable": true,
+					"timeFormat": "hh_mm_ss"
+				},
+				"lblStaff": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Staff",
+					"left": 480,
+					"top": 84,
+					"width": 80,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropStaff": {
+					"type": "dropdown",
+					"dataSource": "Form.staffDrop",
+					"dataSourceTypeHint": "object",
+					"left": 570,
+					"top": 82,
+					"width": 220,
+					"height": 24
+				},
+				"lblForm": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Form",
+					"left": 20,
+					"top": 116,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropForm": {
+					"type": "dropdown",
+					"dataSource": "Form.formDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 114,
+					"width": 200,
+					"height": 24
+				},
+				"lblVisit": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Visit",
+					"left": 480,
+					"top": 116,
+					"width": 80,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropVisit": {
+					"type": "dropdown",
+					"dataSource": "Form.visitDrop",
+					"dataSourceTypeHint": "object",
+					"left": 570,
+					"top": 114,
+					"width": 200,
+					"height": 24
+				},
+				"lblRoute": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Route",
+					"left": 20,
+					"top": 148,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropRoute": {
+					"type": "dropdown",
+					"dataSource": "Form.routeDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 146,
+					"width": 300,
+					"height": 24
+				},
+				"lblContent": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Content",
+					"left": 20,
+					"top": 192,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"inpContent": {
+					"type": "input",
+					"dataSource": "Form.content",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 190,
+					"width": 720,
+					"height": 96,
+					"enterable": true,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"secNeeds": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Needs",
+					"left": 20,
+					"top": 300,
+					"width": 860,
+					"height": 24,
+					"textAlign": "left",
+					"fontWeight": "bold",
+					"fontSize": 13,
+					"class": "section"
+				},
+				"lblNeedsMain": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_NeedsMain",
+					"left": 20,
+					"top": 336,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropNeedsMain": {
+					"type": "dropdown",
+					"dataSource": "Form.needsMainDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 334,
+					"width": 200,
+					"height": 24
+				},
+				"dropNeedsSub": {
+					"type": "dropdown",
+					"dataSource": "Form.needsSubDrop",
+					"dataSourceTypeHint": "object",
+					"left": 360,
+					"top": 334,
+					"width": 300,
+					"height": 24
+				},
+				"lblNeedsSub2": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_NeedsSub",
+					"left": 20,
+					"top": 368,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropNeedsSub2": {
+					"type": "dropdown",
+					"dataSource": "Form.needsSubDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 366,
+					"width": 200,
+					"height": 24
+				},
+				"dropNeedsSub3": {
+					"type": "dropdown",
+					"dataSource": "Form.needsSubDrop",
+					"dataSourceTypeHint": "object",
+					"left": 360,
+					"top": 366,
+					"width": 300,
+					"height": 24
+				},
+				"secResponse": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Response",
+					"left": 20,
+					"top": 412,
+					"width": 860,
+					"height": 24,
+					"textAlign": "left",
+					"fontWeight": "bold",
+					"fontSize": 13,
+					"class": "section"
+				},
+				"lblRespMain": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_ResponseMain",
+					"left": 20,
+					"top": 448,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropRespMain": {
+					"type": "dropdown",
+					"dataSource": "Form.respMainDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 446,
+					"width": 200,
+					"height": 24
+				},
+				"dropRespSub": {
+					"type": "dropdown",
+					"dataSource": "Form.respSubDrop",
+					"dataSourceTypeHint": "object",
+					"left": 360,
+					"top": 446,
+					"width": 300,
+					"height": 24
+				},
+				"lblRespSub2": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_ResponseSub",
+					"left": 20,
+					"top": 480,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropRespSub2": {
+					"type": "dropdown",
+					"dataSource": "Form.respSubDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 478,
+					"width": 200,
+					"height": 24
+				},
+				"dropRespSub3": {
+					"type": "dropdown",
+					"dataSource": "Form.respSubDrop",
+					"dataSourceTypeHint": "object",
+					"left": 360,
+					"top": 478,
+					"width": 300,
+					"height": 24
+				},
+				"lblResult": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Result",
+					"left": 20,
+					"top": 512,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"dropResult": {
+					"type": "dropdown",
+					"dataSource": "Form.resultDrop",
+					"dataSourceTypeHint": "object",
+					"left": 150,
+					"top": 510,
+					"width": 200,
+					"height": 24
+				},
+				"lblNotes": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Notes",
+					"left": 20,
+					"top": 556,
+					"width": 120,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"inpNotes": {
+					"type": "input",
+					"dataSource": "Form.notes",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 554,
+					"width": 720,
+					"height": 60,
+					"enterable": true,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"btnOK": {
+					"type": "button",
+					"text": ":xliff:ConsultEdit_ButtonOK",
+					"left": 640,
+					"top": 636,
+					"width": 110,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnOK.4dm",
+					"defaultButton": true
+				},
+				"btnCancel": {
+					"type": "button",
+					"text": ":xliff:ConsultEdit_ButtonCancel",
+					"left": 760,
+					"top": 636,
+					"width": 110,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnCancel.4dm"
+				}
+			}
+		}
+	]
+}

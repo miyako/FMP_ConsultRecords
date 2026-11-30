@@ -1,0 +1,1782 @@
+{
+	"users": [
+		{
+			"userCode": "0001",
+			"userName": "担当　花子",
+			"activeFlag": "有効",
+			"role": "管理者",
+			"password": "0001",
+			"note": ""
+		},
+		{
+			"userCode": "0002",
+			"userName": "相談　太郎",
+			"activeFlag": "有効",
+			"role": "一般",
+			"password": "0002",
+			"note": ""
+		},
+		{
+			"userCode": "0003",
+			"userName": "名屋見　有海",
+			"activeFlag": "無効",
+			"role": "一般",
+			"password": "0003",
+			"note": ""
+		}
+	],
+	"codes": [
+		{
+			"category": "相談形態",
+			"code": "01",
+			"content": "電話相談",
+			"note": ""
+		},
+		{
+			"category": "相談形態",
+			"code": "02",
+			"content": "面接相談",
+			"note": ""
+		},
+		{
+			"category": "相談形態",
+			"code": "03",
+			"content": "法律相談",
+			"note": ""
+		},
+		{
+			"category": "相談回数",
+			"code": "01",
+			"content": "初回",
+			"note": "⇒ 相談経路へ"
+		},
+		{
+			"category": "相談回数",
+			"code": "02",
+			"content": "再来",
+			"note": ""
+		},
+		{
+			"category": "相談回数",
+			"code": "03",
+			"content": "継続",
+			"note": ""
+		},
+		{
+			"category": "相談回数",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "01",
+			"content": "家族・親族",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "02",
+			"content": "友人・知人",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "03",
+			"content": "区福祉事務所",
+			"note": "生活支援課はこちら"
+		},
+		{
+			"category": "相談経路",
+			"code": "04",
+			"content": "保健福祉センター",
+			"note": "配偶者暴力"
+		},
+		{
+			"category": "相談経路",
+			"code": "05",
+			"content": "子ども・若者の相談機関",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "06",
+			"content": "県・市・区役所（福祉事務所以外）",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "07",
+			"content": "福祉関係機関",
+			"note": "老人向け"
+		},
+		{
+			"category": "相談経路",
+			"code": "08",
+			"content": "その他相談・支援機関",
+			"note": "いのちの電話"
+		},
+		{
+			"category": "相談経路",
+			"code": "09",
+			"content": "病院・クリニック",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "10",
+			"content": "警察",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "11",
+			"content": "当館のパンフレット",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "12",
+			"content": "ＷＥＢ検索",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "13",
+			"content": "以前利用",
+			"note": "原則、面接相談や法律相談の初回の人のみ"
+		},
+		{
+			"category": "相談経路",
+			"code": "14",
+			"content": "その他",
+			"note": ""
+		},
+		{
+			"category": "相談経路",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "性別",
+			"code": "01",
+			"content": "女性",
+			"note": ""
+		},
+		{
+			"category": "性別",
+			"code": "02",
+			"content": "男性",
+			"note": ""
+		},
+		{
+			"category": "性別",
+			"code": "03",
+			"content": "どちらでもない",
+			"note": ""
+		},
+		{
+			"category": "性別",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "01",
+			"content": "10 代以下",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "02",
+			"content": "20 代",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "03",
+			"content": "30 代",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "04",
+			"content": "40 代",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "05",
+			"content": "50 代",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "06",
+			"content": "60 代",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "07",
+			"content": "70 代",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "08",
+			"content": "80 代以上",
+			"note": ""
+		},
+		{
+			"category": "年代",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "01",
+			"content": "中央区",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "02",
+			"content": "稲毛区",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "03",
+			"content": "美浜区",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "04",
+			"content": "花見川区",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "05",
+			"content": "若葉区",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "06",
+			"content": "緑区",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "01",
+			"content": "専業主婦",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "02",
+			"content": "パート・アルバイト",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "03",
+			"content": "非正規フルタイム",
+			"note": "契約、派遣、嘱託など"
+		},
+		{
+			"category": "職業",
+			"code": "04",
+			"content": "正規社員・職員",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "05",
+			"content": "自営・自由業",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "06",
+			"content": "自営手伝い",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "07",
+			"content": "年金生活者",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "08",
+			"content": "生活保護",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "09",
+			"content": "無職",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "10",
+			"content": "大学生",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "11",
+			"content": "中学・高校生",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "12",
+			"content": "小学生",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "13",
+			"content": "その他",
+			"note": ""
+		},
+		{
+			"category": "職業",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "01",
+			"content": "シングル",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "02",
+			"content": "法律婚",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "03",
+			"content": "事実婚",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "04",
+			"content": "同居（交際相手）",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "05",
+			"content": "別居",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "06",
+			"content": "離別",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "07",
+			"content": "死別",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "08",
+			"content": "その他",
+			"note": ""
+		},
+		{
+			"category": "婚姻状況",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "家族状況",
+			"code": "01",
+			"content": "本人のみ",
+			"note": ""
+		},
+		{
+			"category": "家族状況",
+			"code": "02",
+			"content": "本人と親",
+			"note": ""
+		},
+		{
+			"category": "家族状況",
+			"code": "03",
+			"content": "本人とパートナー",
+			"note": ""
+		},
+		{
+			"category": "家族状況",
+			"code": "04",
+			"content": "本人と子ども",
+			"note": "ひとり親"
+		},
+		{
+			"category": "家族状況",
+			"code": "05",
+			"content": "カップルと子ども",
+			"note": "本人とパートナーと子ども"
+		},
+		{
+			"category": "家族状況",
+			"code": "06",
+			"content": "カップルと親と子",
+			"note": "本人とパートナーと親と子（三世代）"
+		},
+		{
+			"category": "家族状況",
+			"code": "07",
+			"content": "その他",
+			"note": "きょうだい、"
+		},
+		{
+			"category": "家族状況",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "相談内容",
+			"code": "01",
+			"content": "本人に関すること",
+			"note": ""
+		},
+		{
+			"category": "相談内容",
+			"code": "02",
+			"content": "夫婦・パートナーに関すること",
+			"note": ""
+		},
+		{
+			"category": "相談内容",
+			"code": "03",
+			"content": "親子に関すること",
+			"note": ""
+		},
+		{
+			"category": "相談内容",
+			"code": "04",
+			"content": "その他",
+			"note": ""
+		},
+		{
+			"category": "相談内容",
+			"code": "99",
+			"content": "不明",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "01",
+			"content": "性別役割の内面化",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "02",
+			"content": "性別役割分業",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "03",
+			"content": "女性の貧困/労働",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "04",
+			"content": "女性に対する暴力",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "05",
+			"content": "女性の健康",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "06",
+			"content": "シングルマザー",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "07",
+			"content": "セクシュアル・マイノリティ",
+			"note": ""
+		},
+		{
+			"category": "ジェンダー項目",
+			"code": "08",
+			"content": "非該当",
+			"note": ""
+		},
+		{
+			"category": "特記事項",
+			"code": "01",
+			"content": "子ども連れの相談",
+			"note": ""
+		},
+		{
+			"category": "特記事項",
+			"code": "02",
+			"content": "望まない妊娠",
+			"note": ""
+		},
+		{
+			"category": "特記事項",
+			"code": "03",
+			"content": "外国人女性からの相談",
+			"note": ""
+		},
+		{
+			"category": "特記事項",
+			"code": "04",
+			"content": "ＡＶ出演強要",
+			"note": ""
+		},
+		{
+			"category": "特記事項",
+			"code": "05",
+			"content": "ＪＫビジネス",
+			"note": ""
+		},
+		{
+			"category": "居住地",
+			"code": "07",
+			"content": "千葉市内",
+			"note": ""
+		}
+	],
+	"needs": [
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "01",
+			"subLabel": "価値観・規範",
+			"description": ""
+		},
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "02",
+			"subLabel": "将来、ライフプランニング",
+			"description": ""
+		},
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "03",
+			"subLabel": "性別役割",
+			"description": ""
+		},
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "04",
+			"subLabel": "結婚観・離婚観",
+			"description": ""
+		},
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "05",
+			"subLabel": "恋愛観",
+			"description": ""
+		},
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "06",
+			"subLabel": "セクシュアリティ",
+			"description": ""
+		},
+		{
+			"mainCode": "01",
+			"mainLabel": "生き方・価値観",
+			"subCode": "07",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "01",
+			"subLabel": "不安、イライラ",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "02",
+			"subLabel": "抑うつ",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "03",
+			"subLabel": "身体症状",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "04",
+			"subLabel": "依存症、嗜癖",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "05",
+			"subLabel": "摂食障害",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "06",
+			"subLabel": "衝撃による心身症状",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "07",
+			"subLabel": "希死念慮",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "08",
+			"subLabel": "孤独感",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "メンタルヘルス",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "01",
+			"subLabel": "産む、産まない",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "02",
+			"subLabel": "不妊",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "03",
+			"subLabel": "更年期",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "04",
+			"subLabel": "HIV、AIDS、STD",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "05",
+			"subLabel": "女性特有の病気・異常",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "06",
+			"subLabel": "性に関する知識",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "07",
+			"subLabel": "その他の病気",
+			"description": "がん、難病、生活習慣病など"
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "からだ",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "01",
+			"subLabel": "別居中の諸問題",
+			"description": "婚姻費用"
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "02",
+			"subLabel": "養育費・財産分与",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "03",
+			"subLabel": "親権・面会交流",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "04",
+			"subLabel": "調停に関する諸問題",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "05",
+			"subLabel": "離婚後の生活不安",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "06",
+			"subLabel": "一方的な離婚要求",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "07",
+			"subLabel": "決断できない",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "08",
+			"subLabel": "離婚の手続き",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "離婚",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "01",
+			"subLabel": "夫婦",
+			"description": "対等でない関係/不倫"
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "02",
+			"subLabel": "親",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "03",
+			"subLabel": "子ども（未成年）",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "04",
+			"subLabel": "子ども（成人）",
+			"description": "子どもの結婚・離婚も含む"
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "05",
+			"subLabel": "義理の親・子",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "06",
+			"subLabel": "きょうだい",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "07",
+			"subLabel": "親族",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "08",
+			"subLabel": "元夫",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "家族・親族",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "人間関係",
+			"subCode": "01",
+			"subLabel": "友人",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "人間関係",
+			"subCode": "02",
+			"subLabel": "恋人",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "人間関係",
+			"subCode": "03",
+			"subLabel": "近隣",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "人間関係",
+			"subCode": "04",
+			"subLabel": "希薄な人間関係",
+			"description": "孤立"
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "人間関係",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": "職場の人間関係は08へ"
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "01",
+			"subLabel": "緊急一時避難・安全確保",
+			"description": ""
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "02",
+			"subLabel": "法的知識・生活再建",
+			"description": ""
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "03",
+			"subLabel": "子どもの問題",
+			"description": ""
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "04",
+			"subLabel": "心理面への影響・孤立",
+			"description": ""
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "05",
+			"subLabel": "暴力への気づき",
+			"description": "被害者としての自覚"
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "06",
+			"subLabel": "加害者に関しての問題",
+			"description": ""
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "07",
+			"subLabel": "デートＤＶ",
+			"description": ""
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "08",
+			"subLabel": "性暴力・性的被害",
+			"description": "18歳未満の性虐待"
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "ＤＶ・暴力",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "01",
+			"subLabel": "就職難・失業・解雇",
+			"description": "自分に合う仕事が見つからない"
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "02",
+			"subLabel": "仕事の過重負担",
+			"description": "両立不安、責任が重い、仕事のことばかり考えてしまう"
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "03",
+			"subLabel": "昇進・昇格",
+			"description": "正社員になれない、昇進できない、評価されない"
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "04",
+			"subLabel": "労働問題",
+			"description": "制度が使えない、条件が違う"
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "05",
+			"subLabel": "ハラスメント・嫌がらせ",
+			"description": "セクハラ、マタハラ、パワハラ等"
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "06",
+			"subLabel": "人間関係",
+			"description": "職場の人間関係"
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "07",
+			"subLabel": "仕事が長続きしない",
+			"description": ""
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "08",
+			"subLabel": "経済困窮",
+			"description": ""
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "仕事・暮らし",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "01",
+			"subLabel": "医療",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "02",
+			"subLabel": "教育",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "03",
+			"subLabel": "福祉",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "04",
+			"subLabel": "警察",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "05",
+			"subLabel": "法律関係",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "06",
+			"subLabel": "自助グループ",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "社会資源",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "10",
+			"mainLabel": "相談室への問合せ等",
+			"subCode": "01",
+			"subLabel": "関係機関からの問合せ",
+			"description": ""
+		},
+		{
+			"mainCode": "10",
+			"mainLabel": "相談室への問合せ等",
+			"subCode": "02",
+			"subLabel": "個人からの問合せ",
+			"description": ""
+		},
+		{
+			"mainCode": "10",
+			"mainLabel": "相談室への問合せ等",
+			"subCode": "03",
+			"subLabel": "要望",
+			"description": ""
+		},
+		{
+			"mainCode": "10",
+			"mainLabel": "相談室への問合せ等",
+			"subCode": "04",
+			"subLabel": "苦情",
+			"description": ""
+		},
+		{
+			"mainCode": "10",
+			"mainLabel": "相談室への問合せ等",
+			"subCode": "09",
+			"subLabel": "その他",
+			"description": ""
+		}
+	],
+	"responses": [
+		{
+			"mainCode": "01",
+			"mainLabel": "傾聴のみ",
+			"subCode": "01",
+			"subLabel": "傾聴",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "カウンセリング",
+			"subCode": "01",
+			"subLabel": "自己決定の支持",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "カウンセリング",
+			"subCode": "02",
+			"subLabel": "問題の整理、明確化",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "カウンセリング",
+			"subCode": "03",
+			"subLabel": "資源の確認",
+			"description": ""
+		},
+		{
+			"mainCode": "02",
+			"mainLabel": "カウンセリング",
+			"subCode": "04",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "01",
+			"subLabel": "法律",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "02",
+			"subLabel": "社会制度",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "03",
+			"subLabel": "DV",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "04",
+			"subLabel": "その他暴力",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "05",
+			"subLabel": "ジェンダー",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "06",
+			"subLabel": "アサーティブネス",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "07",
+			"subLabel": "暴力の影響、トラウマ、PTSD",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "08",
+			"subLabel": "社会資源の使い方",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "09",
+			"subLabel": "書籍紹介",
+			"description": ""
+		},
+		{
+			"mainCode": "03",
+			"mainLabel": "情報提供",
+			"subCode": "10",
+			"subLabel": "その他",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "01",
+			"subLabel": "女性相談センター",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "02",
+			"subLabel": "区役所福祉事務所",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "03",
+			"subLabel": "保健福祉センター",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "04",
+			"subLabel": "こころの健康センター",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "05",
+			"subLabel": "こどもの相談機関",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "06",
+			"subLabel": "県・市・区役所",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "07",
+			"subLabel": "よりそいホットライン・いのちの電話",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "08",
+			"subLabel": "その他相談機関",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "09",
+			"subLabel": "病院・クリニック",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "10",
+			"subLabel": "警察",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "11",
+			"subLabel": "法テラス・弁護士会等法律関係機関",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "12",
+			"subLabel": "就職支援・労働関係機関",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "13",
+			"subLabel": "福祉関係機関",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "14",
+			"subLabel": "自助グループ",
+			"description": ""
+		},
+		{
+			"mainCode": "04",
+			"mainLabel": "他機関紹介",
+			"subCode": "15",
+			"subLabel": "その他（　　　　　　　　　　　　　　）",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "関係機関との連絡",
+			"subCode": "01",
+			"subLabel": "市・区へのケース会議（リファーを含む）",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "関係機関との連絡",
+			"subCode": "02",
+			"subLabel": "警察へのケース協議",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "関係機関との連絡",
+			"subCode": "03",
+			"subLabel": "児童相談所へのケース協議",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "関係機関との連絡",
+			"subCode": "04",
+			"subLabel": "その他機関へのケース協議",
+			"description": ""
+		},
+		{
+			"mainCode": "05",
+			"mainLabel": "関係機関との連絡",
+			"subCode": "05",
+			"subLabel": "コンサルテーション",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "当組織の事業紹介",
+			"subCode": "01",
+			"subLabel": "講座事業",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "当組織の事業紹介",
+			"subCode": "02",
+			"subLabel": "図書コーナー",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "当組織の事業紹介",
+			"subCode": "03",
+			"subLabel": "活動団体紹介",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "当組織の事業紹介",
+			"subCode": "04",
+			"subLabel": "相談事業",
+			"description": ""
+		},
+		{
+			"mainCode": "06",
+			"mainLabel": "当組織の事業紹介",
+			"subCode": "05",
+			"subLabel": "その他",
+			"description": "面談の予約の電話"
+		},
+		{
+			"mainCode": "07",
+			"mainLabel": "相談に伴う連絡",
+			"subCode": "",
+			"subLabel": "",
+			"description": ""
+		},
+		{
+			"mainCode": "08",
+			"mainLabel": "専門相談員との連絡",
+			"subCode": "",
+			"subLabel": "",
+			"description": ""
+		},
+		{
+			"mainCode": "09",
+			"mainLabel": "対応不能",
+			"subCode": "",
+			"subLabel": "",
+			"description": ""
+		}
+	],
+	"results": [
+		{
+			"code": "01",
+			"label": "終結",
+			"note": ""
+		},
+		{
+			"code": "02",
+			"label": "継続",
+			"note": "様子を聞きたり、見守りの必要がある場合"
+		},
+		{
+			"code": "03",
+			"label": "面接予約",
+			"note": ""
+		},
+		{
+			"code": "04",
+			"label": "他機関紹介",
+			"note": ""
+		}
+	],
+	"clients": [
+		{
+			"clientID": "M230001",
+			"fullName": "フルカワミチコ",
+			"genderCode": "01",
+			"gender": "女性",
+			"ageGroupCode": "06",
+			"ageGroup": "60 代",
+			"occupationCode": "02",
+			"occupation": "パート・アルバイト",
+			"residenceCode": "01",
+			"residence": "中央区",
+			"contact": "0566238771",
+			"maritalStatusCode": "02",
+			"maritalStatus": "法律婚",
+			"familyStatusCode": "03",
+			"familyStatus": "本人とパートナー",
+			"fiscalYear": 2023,
+			"clientNo": 1,
+			"status": "確定",
+			"cautionNote": "",
+			"attentionFlag": false,
+			"careNote": "",
+			"progressMemo": "見守り",
+			"urgency": "中",
+			"lastConsultDate": ""
+		},
+		{
+			"clientID": "M230002",
+			"fullName": "アキモトリョウタ",
+			"genderCode": "02",
+			"gender": "男性",
+			"ageGroupCode": "04",
+			"ageGroup": "40 代",
+			"occupationCode": "04",
+			"occupation": "正規社員・職員",
+			"residenceCode": "03",
+			"residence": "美浜区",
+			"contact": "0985143789",
+			"maritalStatusCode": "02",
+			"maritalStatus": "法律婚",
+			"familyStatusCode": "03",
+			"familyStatus": "本人とパートナー",
+			"fiscalYear": 2023,
+			"clientNo": 2,
+			"status": "確定",
+			"cautionNote": "",
+			"attentionFlag": false,
+			"careNote": "相談者本人もかなりつらそうな様子です",
+			"progressMemo": "見守り",
+			"urgency": "低",
+			"lastConsultDate": ""
+		},
+		{
+			"clientID": "M230003",
+			"fullName": "すずきこうた",
+			"genderCode": "02",
+			"gender": "男性",
+			"ageGroupCode": "01",
+			"ageGroup": "10 代以下",
+			"occupationCode": "11",
+			"occupation": "中学・高校生",
+			"residenceCode": "99",
+			"residence": "不明",
+			"contact": "080-6-1234-5678",
+			"maritalStatusCode": "01",
+			"maritalStatus": "シングル",
+			"familyStatusCode": "02",
+			"familyStatus": "本人と親",
+			"fiscalYear": 2023,
+			"clientNo": 3,
+			"status": "確定",
+			"cautionNote": "",
+			"attentionFlag": false,
+			"careNote": "",
+			"progressMemo": "",
+			"urgency": "低",
+			"lastConsultDate": ""
+		}
+	],
+	"consultations": [
+		{
+			"clientID": "M230001",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"formCode": "01",
+			"form": "電話相談",
+			"consultDate": "2024/03/01",
+			"timeFrom": "10:00:00",
+			"timeTo": "11:00:00",
+			"visitCountCode": "01",
+			"visitCount": "初回",
+			"routeCode": "11",
+			"route": "当館のパンフレット",
+			"content": "夫から離婚調停を申し立てられた。会社経営の夫は社会的な人望が厚く、収入も高額であると思われるが、結婚当初から夫が家計を管理し、生活費として一定額を渡されるだけだった。夫が休みの時には友人と会うことも、実家に帰ることもいい顔をしないため、夫の機嫌を損ねないよう、気を使ってきた。最近は外泊が多くなり、女性関係も心配になったので思い切って確かめたところ、怒って家を出ていってしまった。これまで何かと夫の意向を一番にし、我慢して家庭を支えてきたのに悔しくてたまらない。",
+			"needsMainCode": "04",
+			"needsMain": "離婚",
+			"needsSubCode": "04",
+			"needsSub": "調停に関する諸問題",
+			"needsSubMainCode": "",
+			"needsSubMain": "",
+			"needsSubSubCode": "",
+			"needsSubSub": "",
+			"genderItem": "女性に対する暴力",
+			"responseMainCode": "02",
+			"responseMain": "カウンセリング",
+			"responseSubCode": "02",
+			"responseSub": "問題の整理、明確化",
+			"responseSubMainCode": "06",
+			"responseSubMain": "当組織の事業紹介",
+			"responseSubSubCode": "01",
+			"responseSubSub": "講座事業",
+			"resultCode": "03",
+			"result": "面接予約",
+			"otherDate": "2024/03/15",
+			"otherTime": "11:00:00",
+			"notes": "",
+			"detailNo": "0001"
+		},
+		{
+			"clientID": "M230002",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"formCode": "01",
+			"form": "電話相談",
+			"consultDate": "2024/03/02",
+			"timeFrom": "12:00:00",
+			"timeTo": "13:00:00",
+			"visitCountCode": "01",
+			"visitCount": "初回",
+			"routeCode": "02",
+			"route": "友人・知人",
+			"content": "妻がスマホゲームにハマってしまい、家事も子供の世話もやらなくなってしまった。やめさせたいが、泣いて怒るのでお手上げ状態である。子供は４歳（年中）。妻はパートで働いているが最近は休みがちになっている。週末に自分が掃除や洗濯をしてなんとかやっているが子供のためにも離婚をしたいが、妻がうつ気味なので何かあっても困るので悩んでいる。",
+			"needsMainCode": "05",
+			"needsMain": "家族・親族",
+			"needsSubCode": "01",
+			"needsSub": "夫婦",
+			"needsSubMainCode": "02",
+			"needsSubMain": "メンタルヘルス",
+			"needsSubSubCode": "04",
+			"needsSubSub": "依存症、嗜癖",
+			"genderItem": "非該当",
+			"responseMainCode": "02",
+			"responseMain": "カウンセリング",
+			"responseSubCode": "02",
+			"responseSub": "問題の整理、明確化",
+			"responseSubMainCode": "04",
+			"responseSubMain": "他機関紹介",
+			"responseSubSubCode": "03",
+			"responseSubSub": "保健福祉センター",
+			"resultCode": "02",
+			"result": "継続",
+			"otherDate": "",
+			"otherTime": "",
+			"notes": "",
+			"detailNo": "0002"
+		},
+		{
+			"clientID": "M230001",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"formCode": "02",
+			"form": "面接相談",
+			"consultDate": "2024/03/15",
+			"timeFrom": "11:00:00",
+			"timeTo": "12:30:00",
+			"visitCountCode": "03",
+			"visitCount": "継続",
+			"routeCode": "",
+			"route": "",
+			"content": "電話を受けて、夫と話し合ってみようと思ったが、言葉の暴力がすごくて負けてしまう。冷静に話ができないので困っている。浮気はもうしないと言っているが、離婚の話はまだ出てくる。関係を修復したいと思っているが、離婚も考え始めた。子供も離婚してもよいと言っている。",
+			"needsMainCode": "05",
+			"needsMain": "家族・親族",
+			"needsSubCode": "01",
+			"needsSub": "夫婦",
+			"needsSubMainCode": "04",
+			"needsSubMain": "離婚",
+			"needsSubSubCode": "06",
+			"needsSubSub": "一方的な離婚要求",
+			"genderItem": "非該当",
+			"responseMainCode": "02",
+			"responseMain": "カウンセリング",
+			"responseSubCode": "02",
+			"responseSub": "問題の整理、明確化",
+			"responseSubMainCode": "",
+			"responseSubMain": "",
+			"responseSubSubCode": "",
+			"responseSubSub": "",
+			"resultCode": "02",
+			"result": "継続",
+			"otherDate": "",
+			"otherTime": "",
+			"notes": "",
+			"detailNo": "0003"
+		},
+		{
+			"clientID": "M230003",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"formCode": "01",
+			"form": "電話相談",
+			"consultDate": "2024/03/18",
+			"timeFrom": "9:00:00",
+			"timeTo": "10:20:00",
+			"visitCountCode": "01",
+			"visitCount": "初回",
+			"routeCode": "12",
+			"route": "ＷＥＢ検索",
+			"content": "友人からいじめを受けている。ある日急に話を無視された。初めは無視されるだけだったが、徐々にエスカレートし大声で悪口を言われたり、トイレなどの人目につかない場所で殴られることもある。\n母親から先生には報告しているが、まだいじめが続いている。\n常に不安でしかたがない。これからどのようにしていけばよいか相談したい。",
+			"needsMainCode": "06",
+			"needsMain": "人間関係",
+			"needsSubCode": "01",
+			"needsSub": "友人",
+			"needsSubMainCode": "02",
+			"needsSubMain": "メンタルヘルス",
+			"needsSubSubCode": "08",
+			"needsSubSub": "孤独感",
+			"genderItem": "非該当",
+			"responseMainCode": "01",
+			"responseMain": "傾聴のみ",
+			"responseSubCode": "01",
+			"responseSub": "傾聴",
+			"responseSubMainCode": "04",
+			"responseSubMain": "他機関紹介",
+			"responseSubSubCode": "05",
+			"responseSubSub": "こどもの相談機関",
+			"resultCode": "02",
+			"result": "継続",
+			"otherDate": "",
+			"otherTime": "",
+			"notes": "",
+			"detailNo": "0004"
+		},
+		{
+			"clientID": "M230001",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"formCode": "01",
+			"form": "電話相談",
+			"consultDate": "2024/03/18",
+			"timeFrom": "14:00:00",
+			"timeTo": "16:00:00",
+			"visitCountCode": "03",
+			"visitCount": "継続",
+			"routeCode": "",
+			"route": "",
+			"content": "離婚の決心がつきはじめたが、どのようにすすめてよいかわからない。離婚する前にきちんと話し合いをしたい。慰謝料などをもらいたい。",
+			"needsMainCode": "04",
+			"needsMain": "離婚",
+			"needsSubCode": "02",
+			"needsSub": "養育費・財産分与",
+			"needsSubMainCode": "04",
+			"needsSubMain": "離婚",
+			"needsSubSubCode": "05",
+			"needsSubSub": "離婚後の生活不安",
+			"genderItem": "非該当",
+			"responseMainCode": "04",
+			"responseMain": "他機関紹介",
+			"responseSubCode": "11",
+			"responseSub": "法テラス・弁護士会等法律関係機関",
+			"responseSubMainCode": "",
+			"responseSubMain": "",
+			"responseSubSubCode": "",
+			"responseSubSub": "",
+			"resultCode": "02",
+			"result": "継続",
+			"otherDate": "",
+			"otherTime": "",
+			"notes": "",
+			"detailNo": "0005"
+		},
+		{
+			"clientID": "M230003",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"formCode": "",
+			"form": "",
+			"consultDate": "",
+			"timeFrom": "",
+			"timeTo": "",
+			"visitCountCode": "",
+			"visitCount": "",
+			"routeCode": "",
+			"route": "",
+			"content": "",
+			"needsMainCode": "",
+			"needsMain": "",
+			"needsSubCode": "",
+			"needsSub": "",
+			"needsSubMainCode": "",
+			"needsSubMain": "",
+			"needsSubSubCode": "",
+			"needsSubSub": "",
+			"genderItem": "",
+			"responseMainCode": "",
+			"responseMain": "",
+			"responseSubCode": "",
+			"responseSub": "",
+			"responseSubMainCode": "",
+			"responseSubMain": "",
+			"responseSubSubCode": "",
+			"responseSubSub": "",
+			"resultCode": "",
+			"result": "",
+			"otherDate": "",
+			"otherTime": "",
+			"notes": "",
+			"detailNo": "0001"
+		}
+	],
+	"messages": [
+		{
+			"clientID": "M230001",
+			"entryDate": "2024/03/04",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"content": "次回面談時は、筆記用具をもってくるように言ってください",
+			"acknowledged": true,
+			"doneFlag": false,
+			"doneDate": "",
+			"doneBy": ""
+		},
+		{
+			"clientID": "M230002",
+			"entryDate": "2024/03/21",
+			"staffCode": "0001",
+			"staffName": "担当　花子",
+			"content": "他の機関を紹介する提案をしてください",
+			"acknowledged": true,
+			"doneFlag": true,
+			"doneDate": "2024/03/21",
+			"doneBy": "担当　花子"
+		}
+	]
+}

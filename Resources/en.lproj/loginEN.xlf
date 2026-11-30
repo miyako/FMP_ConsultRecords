@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="login" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Login_WindowTitle" resname="Login_WindowTitle">
+				<source>Login</source>
+				<target>Login</target>
+			</trans-unit>
+			<trans-unit id="Login_Title" resname="Login_Title">
+				<source>Consultation Records Management</source>
+				<target>Consultation Records Management</target>
+			</trans-unit>
+			<trans-unit id="Login_Subtitle" resname="Login_Subtitle">
+				<source>Sign in to continue</source>
+				<target>Sign in to continue</target>
+			</trans-unit>
+			<trans-unit id="Login_UserCode" resname="Login_UserCode">
+				<source>User code</source>
+				<target>User code</target>
+			</trans-unit>
+			<trans-unit id="Login_Password" resname="Login_Password">
+				<source>Password</source>
+				<target>Password</target>
+			</trans-unit>
+			<trans-unit id="Login_ButtonLogin" resname="Login_ButtonLogin">
+				<source>Log in</source>
+				<target>Log in</target>
+			</trans-unit>
+			<trans-unit id="AlertLoginFailed" resname="AlertLoginFailed">
+				<source>User code or password is incorrect, or the account is inactive.</source>
+				<target>User code or password is incorrect, or the account is inactive.</target>
+			</trans-unit>
+			<trans-unit id="AlertButtonOK" resname="AlertButtonOK">
+				<source>OK</source>
+				<target>OK</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

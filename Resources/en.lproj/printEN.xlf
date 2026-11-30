@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="print" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Print_Title" resname="Print_Title">
+				<source>Consultation record</source>
+				<target>Consultation record</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

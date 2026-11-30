@@ -1,0 +1,129 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 760,
+	"windowMinHeight": 520,
+	"windowMaxWidth": 760,
+	"windowMaxHeight": 520,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad",
+		"onUnload"
+	],
+	"windowTitle": ":xliff:MasterList_WindowTitle",
+	"destination": "listScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 760,
+					"height": 48,
+					"class": "band"
+				},
+				"lblTitle": {
+					"type": "text",
+					"text": ":xliff:MasterList_WindowTitle",
+					"left": 16,
+					"top": 14,
+					"width": 200,
+					"height": 22,
+					"textAlign": "left",
+					"fontWeight": "bold",
+					"fontSize": 14,
+					"class": "bandTitle"
+				},
+				"dropCategory": {
+					"type": "dropdown",
+					"dataSource": "Form.categoryDrop",
+					"dataSourceTypeHint": "object",
+					"left": 380,
+					"top": 12,
+					"width": 240,
+					"height": 24
+				},
+				"lbCodes": {
+					"type": "listbox",
+					"dataSource": "Form.codes",
+					"resizingMode": "legacy",
+					"left": 12,
+					"top": 60,
+					"width": 736,
+					"height": 400,
+					"rowHeight": "22px",
+					"hideExtraBlankRows": true,
+					"columns": [
+						{
+							"name": "colCategory",
+							"dataSource": "This.category",
+							"width": 120,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colCategory",
+								"text": ":xliff:MasterList_ColCategory"
+							}
+						},
+						{
+							"name": "colCode",
+							"dataSource": "This.code",
+							"width": 60,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colCode",
+								"text": ":xliff:MasterList_ColCode"
+							}
+						},
+						{
+							"name": "colContent",
+							"dataSource": "This.content",
+							"width": 220,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colContent",
+								"text": ":xliff:MasterList_ColContent"
+							}
+						},
+						{
+							"name": "colNote",
+							"dataSource": "This.note",
+							"width": 300,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colNote",
+								"text": ":xliff:MasterList_ColNote"
+							}
+						}
+					],
+					"class": "listbox"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": ":xliff:ConsultList_ButtonClose",
+					"left": 628,
+					"top": 472,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnClose.4dm"
+				}
+			}
+		}
+	]
+}

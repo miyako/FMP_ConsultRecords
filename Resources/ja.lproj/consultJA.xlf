@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="consult" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="ConsultList_WindowTitle" resname="ConsultList_WindowTitle">
+				<source>Consultation records</source>
+				<target>相談記録</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_Search" resname="ConsultList_Search">
+				<source>Search</source>
+				<target>検索</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonNew" resname="ConsultList_ButtonNew">
+				<source>New</source>
+				<target>新規</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonEdit" resname="ConsultList_ButtonEdit">
+				<source>Edit</source>
+				<target>編集</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonPDF" resname="ConsultList_ButtonPDF">
+				<source>Export PDF</source>
+				<target>PDF出力</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ButtonClose" resname="ConsultList_ButtonClose">
+				<source>Close</source>
+				<target>閉じる</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColDate" resname="ConsultList_ColDate">
+				<source>Date</source>
+				<target>相談日</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColClient" resname="ConsultList_ColClient">
+				<source>Client</source>
+				<target>相談者</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColName" resname="ConsultList_ColName">
+				<source>Name</source>
+				<target>氏名</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColForm" resname="ConsultList_ColForm">
+				<source>Form</source>
+				<target>形態</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColNeeds" resname="ConsultList_ColNeeds">
+				<source>Needs</source>
+				<target>相談ニーズ</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColContent" resname="ConsultList_ColContent">
+				<source>Content</source>
+				<target>相談内容</target>
+			</trans-unit>
+			<trans-unit id="ConsultList_ColResult" resname="ConsultList_ColResult">
+				<source>Result</source>
+				<target>対応結果</target>
+			</trans-unit>
+			<trans-unit id="AlertSelectRecord" resname="AlertSelectRecord">
+				<source>Select a record first.</source>
+				<target>対象レコードを選択してください。</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_WindowTitle" resname="ConsultEdit_WindowTitle">
+				<source>Consultation record</source>
+				<target>相談記録入力</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_SectionRecord" resname="ConsultEdit_SectionRecord">
+				<source>Consultation</source>
+				<target>相談記録</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Client" resname="ConsultEdit_Client">
+				<source>Client</source>
+				<target>相談者</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Date" resname="ConsultEdit_Date">
+				<source>Date</source>
+				<target>相談日</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_TimeFrom" resname="ConsultEdit_TimeFrom">
+				<source>From</source>
+				<target>開始</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_TimeTo" resname="ConsultEdit_TimeTo">
+				<source>To</source>
+				<target>終了</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Form" resname="ConsultEdit_Form">
+				<source>Form</source>
+				<target>形態</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Visit" resname="ConsultEdit_Visit">
+				<source>Visit</source>
+				<target>相談回数</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Route" resname="ConsultEdit_Route">
+				<source>Route</source>
+				<target>相談経路</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Staff" resname="ConsultEdit_Staff">
+				<source>Staff</source>
+				<target>担当者</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Content" resname="ConsultEdit_Content">
+				<source>Content</source>
+				<target>相談内容</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Needs" resname="ConsultEdit_Needs">
+				<source>Consultation needs</source>
+				<target>相談ニーズ</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_NeedsMain" resname="ConsultEdit_NeedsMain">
+				<source>Needs (main)</source>
+				<target>相談ニーズ（主）</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_NeedsSub" resname="ConsultEdit_NeedsSub">
+				<source>Needs (sub)</source>
+				<target>相談ニーズ（副）</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Response" resname="ConsultEdit_Response">
+				<source>Response</source>
+				<target>対応内容</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ResponseMain" resname="ConsultEdit_ResponseMain">
+				<source>Response (main)</source>
+				<target>対応内容（主）</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ResponseSub" resname="ConsultEdit_ResponseSub">
+				<source>Response (sub)</source>
+				<target>対応内容（副）</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Result" resname="ConsultEdit_Result">
+				<source>Result</source>
+				<target>対応結果</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_Notes" resname="ConsultEdit_Notes">
+				<source>Notes</source>
+				<target>特記事項</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ButtonOK" resname="ConsultEdit_ButtonOK">
+				<source>Save</source>
+				<target>保存</target>
+			</trans-unit>
+			<trans-unit id="ConsultEdit_ButtonCancel" resname="ConsultEdit_ButtonCancel">
+				<source>Cancel</source>
+				<target>キャンセル</target>
+			</trans-unit>
+			<trans-unit id="AlertSelectClient" resname="AlertSelectClient">
+				<source>Select a client.</source>
+				<target>相談者を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="AlertSaved" resname="AlertSaved">
+				<source>Saved.</source>
+				<target>保存しました。</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

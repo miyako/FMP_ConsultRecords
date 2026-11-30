@@ -1,0 +1,214 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 595,
+	"windowMinHeight": 842,
+	"windowMaxWidth": 595,
+	"windowMaxHeight": 842,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Print_Title",
+	"destination": "detailPrinter",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"prtTitle": {
+					"type": "text",
+					"text": ":xliff:Print_Title",
+					"left": 40,
+					"top": 40,
+					"width": 515,
+					"height": 24,
+					"textAlign": "center",
+					"fontWeight": "bold",
+					"fontSize": 15
+				},
+				"lblPrtclient": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Client",
+					"left": 40,
+					"top": 90,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtClient": {
+					"type": "input",
+					"dataSource": "Form.prtClient",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 90,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtdate": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Date",
+					"left": 40,
+					"top": 114,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtDate": {
+					"type": "input",
+					"dataSource": "Form.prtDate",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 114,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtstaff": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Staff",
+					"left": 40,
+					"top": 138,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtStaff": {
+					"type": "input",
+					"dataSource": "Form.prtStaff",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 138,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtform": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Form",
+					"left": 40,
+					"top": 162,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtForm": {
+					"type": "input",
+					"dataSource": "Form.prtForm",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 162,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtneeds": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Needs",
+					"left": 40,
+					"top": 186,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtNeeds": {
+					"type": "input",
+					"dataSource": "Form.prtNeeds",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 186,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtresponse": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Response",
+					"left": 40,
+					"top": 210,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtResponse": {
+					"type": "input",
+					"dataSource": "Form.prtResponse",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 210,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtresult": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Result",
+					"left": 40,
+					"top": 234,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtResult": {
+					"type": "input",
+					"dataSource": "Form.prtResult",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 234,
+					"width": 405,
+					"height": 18,
+					"enterable": false
+				},
+				"lblPrtContent": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Content",
+					"left": 40,
+					"top": 258,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtContent": {
+					"type": "input",
+					"dataSource": "Form.prtContent",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 258,
+					"width": 405,
+					"height": 220,
+					"enterable": false,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"lblPrtNotes": {
+					"type": "text",
+					"text": ":xliff:ConsultEdit_Notes",
+					"left": 40,
+					"top": 490,
+					"width": 100,
+					"height": 18,
+					"textAlign": "right"
+				},
+				"prtNotes": {
+					"type": "input",
+					"dataSource": "Form.prtNotes",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 490,
+					"width": 405,
+					"height": 120,
+					"enterable": false,
+					"multiline": "yes",
+					"wordwrap": "normal"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,215 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 820,
+	"windowMinHeight": 500,
+	"windowMaxWidth": 820,
+	"windowMaxHeight": 500,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad",
+		"onUnload"
+	],
+	"windowTitle": ":xliff:ClientList_WindowTitle",
+	"destination": "listScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 820,
+					"height": 48,
+					"class": "band"
+				},
+				"lblTitle": {
+					"type": "text",
+					"text": ":xliff:ClientList_WindowTitle",
+					"left": 16,
+					"top": 14,
+					"width": 200,
+					"height": 22,
+					"textAlign": "left",
+					"fontWeight": "bold",
+					"fontSize": 14,
+					"class": "bandTitle"
+				},
+				"inpSearch": {
+					"type": "input",
+					"dataSource": "Form.searchText",
+					"dataSourceTypeHint": "text",
+					"left": 380,
+					"top": 12,
+					"width": 240,
+					"height": 24,
+					"enterable": true
+				},
+				"btnSearch": {
+					"type": "button",
+					"text": ":xliff:ConsultList_Search",
+					"left": 630,
+					"top": 12,
+					"width": 90,
+					"height": 24,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnSearch.4dm"
+				},
+				"lbClients": {
+					"type": "listbox",
+					"dataSource": "Form.clients",
+					"resizingMode": "legacy",
+					"left": 12,
+					"top": 60,
+					"width": 796,
+					"height": 380,
+					"rowHeight": "22px",
+					"hideExtraBlankRows": true,
+					"columns": [
+						{
+							"name": "colID",
+							"dataSource": "This.clientID",
+							"width": 90,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colID",
+								"text": ":xliff:ClientList_ColID"
+							}
+						},
+						{
+							"name": "colName",
+							"dataSource": "This.fullName",
+							"width": 140,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colName",
+								"text": ":xliff:ClientList_ColName"
+							}
+						},
+						{
+							"name": "colGender",
+							"dataSource": "This.gender",
+							"width": 70,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colGender",
+								"text": ":xliff:ClientList_ColGender"
+							}
+						},
+						{
+							"name": "colAge",
+							"dataSource": "This.ageGroup",
+							"width": 80,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colAge",
+								"text": ":xliff:ClientList_ColAge"
+							}
+						},
+						{
+							"name": "colResidence",
+							"dataSource": "This.residence",
+							"width": 90,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colResidence",
+								"text": ":xliff:ClientList_ColResidence"
+							}
+						},
+						{
+							"name": "colContact",
+							"dataSource": "This.contact",
+							"width": 120,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colContact",
+								"text": ":xliff:ClientList_ColContact"
+							}
+						},
+						{
+							"name": "colUrgency",
+							"dataSource": "This.urgency",
+							"width": 60,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colUrgency",
+								"text": ":xliff:ClientEdit_Urgency"
+							}
+						},
+						{
+							"name": "colLast",
+							"dataSource": "This.lastConsultDate",
+							"width": 90,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colLast",
+								"text": ":xliff:ClientList_ColLast"
+							},
+							"dateFormat": "iso8601"
+						}
+					],
+					"currentItemSource": "Form.currentClient",
+					"class": "listbox"
+				},
+				"btnNew": {
+					"type": "button",
+					"text": ":xliff:ConsultList_ButtonNew",
+					"left": 12,
+					"top": 452,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnNew.4dm"
+				},
+				"btnEdit": {
+					"type": "button",
+					"text": ":xliff:ConsultList_ButtonEdit",
+					"left": 140,
+					"top": 452,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnEdit.4dm"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": ":xliff:ConsultList_ButtonClose",
+					"left": 688,
+					"top": 452,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnClose.4dm"
+				}
+			}
+		}
+	]
+}

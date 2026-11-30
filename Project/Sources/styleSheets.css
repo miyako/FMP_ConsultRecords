@@ -1,0 +1,27 @@
+/* FMP_ConsultRecords style sheets (4dcss) */
+
+.band {
+	fill: #2f5a83;
+}
+
+.bandTitle {
+	fontFamily: "Hiragino Sans";
+	fontSize: 16px;
+	color: #ffffff;
+}
+
+.section {
+	color: #2f5a83;
+	borderStyle: solid;
+	borderWidth: 0px;
+	borderBottomWidth: 1px;
+	borderColor: #2f5a83;
+}
+
+.panel {
+	fill: #f4f6f8;
+}
+
+.listbox {
+	fontSize: 12px;
+}

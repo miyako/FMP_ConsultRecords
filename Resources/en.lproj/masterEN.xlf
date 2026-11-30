@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="master" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="MasterList_WindowTitle" resname="MasterList_WindowTitle">
+				<source>Master settings</source>
+				<target>Master settings</target>
+			</trans-unit>
+			<trans-unit id="MasterList_ColCategory" resname="MasterList_ColCategory">
+				<source>Category</source>
+				<target>Category</target>
+			</trans-unit>
+			<trans-unit id="MasterList_ColCode" resname="MasterList_ColCode">
+				<source>Code</source>
+				<target>Code</target>
+			</trans-unit>
+			<trans-unit id="MasterList_ColContent" resname="MasterList_ColContent">
+				<source>Content</source>
+				<target>Content</target>
+			</trans-unit>
+			<trans-unit id="MasterList_ColNote" resname="MasterList_ColNote">
+				<source>Note</source>
+				<target>Note</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

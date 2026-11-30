@@ -1,0 +1,159 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 820,
+	"windowMinHeight": 470,
+	"windowMaxWidth": 820,
+	"windowMaxHeight": 470,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad",
+		"onUnload"
+	],
+	"windowTitle": ":xliff:MessageList_WindowTitle",
+	"destination": "listScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 820,
+					"height": 48,
+					"class": "band"
+				},
+				"lblTitle": {
+					"type": "text",
+					"text": ":xliff:MessageList_WindowTitle",
+					"left": 16,
+					"top": 14,
+					"width": 240,
+					"height": 22,
+					"textAlign": "left",
+					"fontWeight": "bold",
+					"fontSize": 14,
+					"class": "bandTitle"
+				},
+				"lbMessages": {
+					"type": "listbox",
+					"dataSource": "Form.messages",
+					"resizingMode": "legacy",
+					"left": 12,
+					"top": 60,
+					"width": 796,
+					"height": 350,
+					"rowHeight": "22px",
+					"hideExtraBlankRows": true,
+					"columns": [
+						{
+							"name": "colDate",
+							"dataSource": "This.entryDate",
+							"width": 90,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colDate",
+								"text": ":xliff:MessageList_ColDate"
+							},
+							"dateFormat": "iso8601"
+						},
+						{
+							"name": "colClient",
+							"dataSource": "This.clientID",
+							"width": 90,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colClient",
+								"text": ":xliff:MessageList_ColClient"
+							}
+						},
+						{
+							"name": "colBy",
+							"dataSource": "This.staffName",
+							"width": 110,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colBy",
+								"text": ":xliff:MessageList_ColBy"
+							}
+						},
+						{
+							"name": "colContent",
+							"dataSource": "This.content",
+							"width": 320,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colContent",
+								"text": ":xliff:MessageList_ColContent"
+							}
+						},
+						{
+							"name": "colDone",
+							"dataSource": "This.doneFlag",
+							"width": 60,
+							"minWidth": 40,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdr_colDone",
+								"text": ":xliff:MessageList_ColDone"
+							}
+						}
+					],
+					"currentItemSource": "Form.currentMessage",
+					"class": "listbox"
+				},
+				"btnNew": {
+					"type": "button",
+					"text": ":xliff:ConsultList_ButtonNew",
+					"left": 12,
+					"top": 422,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnNew.4dm"
+				},
+				"btnDone": {
+					"type": "button",
+					"text": ":xliff:MessageList_ButtonDone",
+					"left": 140,
+					"top": 422,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnDone.4dm"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": ":xliff:ConsultList_ButtonClose",
+					"left": 688,
+					"top": 422,
+					"width": 120,
+					"height": 28,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnClose.4dm"
+				}
+			}
+		}
+	]
+}

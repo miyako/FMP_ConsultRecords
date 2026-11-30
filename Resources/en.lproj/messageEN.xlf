@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="message" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="MessageList_WindowTitle" resname="MessageList_WindowTitle">
+				<source>Handover messages</source>
+				<target>Handover messages</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColDate" resname="MessageList_ColDate">
+				<source>Entered</source>
+				<target>Entered</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColClient" resname="MessageList_ColClient">
+				<source>Client</source>
+				<target>Client</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColBy" resname="MessageList_ColBy">
+				<source>By</source>
+				<target>By</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColContent" resname="MessageList_ColContent">
+				<source>Message</source>
+				<target>Message</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColDone" resname="MessageList_ColDone">
+				<source>Done</source>
+				<target>Done</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ButtonDone" resname="MessageList_ButtonDone">
+				<source>Mark done</source>
+				<target>Mark done</target>
+			</trans-unit>
+			<trans-unit id="MessageEdit_WindowTitle" resname="MessageEdit_WindowTitle">
+				<source>Handover message</source>
+				<target>Handover message</target>
+			</trans-unit>
+			<trans-unit id="MessageEdit_Client" resname="MessageEdit_Client">
+				<source>Client</source>
+				<target>Client</target>
+			</trans-unit>
+			<trans-unit id="MessageEdit_Content" resname="MessageEdit_Content">
+				<source>Message</source>
+				<target>Message</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

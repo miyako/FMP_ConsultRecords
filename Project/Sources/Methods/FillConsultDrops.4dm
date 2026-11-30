@@ -1,0 +1,23 @@
+//%attributes = {"lang":"en"} comment added and reserved by 4D.
+// Fill the object-based dropdowns of ConsultEdit with parallel label/code arrays.
+#DECLARE
+Form.clientDrop := New object("values"; cs.Lookup.new().clientLabels(); "index"; 0)
+Form.clientIDs := cs.Lookup.new().clientIDs()
+Form.staffDrop := New object("values"; cs.Lookup.new().staffLabels(); "index"; 0)
+Form.staffCodes := cs.Lookup.new().staffCodes()
+Form.formDrop := New object("values"; cs.Lookup.new().labelsFor("形態"); "index"; 0)
+Form.formCodes := cs.Lookup.new().codesFor("形態")
+Form.visitDrop := New object("values"; cs.Lookup.new().labelsFor("相談回数"); "index"; 0)
+Form.visitCodes := cs.Lookup.new().codesFor("相談回数")
+Form.routeDrop := New object("values"; cs.Lookup.new().labelsFor("相談経路"); "index"; 0)
+Form.routeCodes := cs.Lookup.new().codesFor("相談経路")
+Form.needsLabels := cs.Lookup.new().needLabels()
+Form.needsCodes := cs.Lookup.new().needCodes()
+Form.needsMainDrop := New object("values"; Form.needsLabels; "index"; 0)
+Form.needsSubDrop := New object("values"; Form.needsLabels; "index"; 0)
+Form.respLabels := cs.Lookup.new().responseLabels()
+Form.respCodes := cs.Lookup.new().responseCodes()
+Form.respMainDrop := New object("values"; Form.respLabels; "index"; 0)
+Form.respSubDrop := New object("values"; Form.respLabels; "index"; 0)
+Form.resultDrop := New object("values"; cs.Lookup.new().resultLabels(); "index"; 0)
+Form.resultCodes := cs.Lookup.new().resultCodes()

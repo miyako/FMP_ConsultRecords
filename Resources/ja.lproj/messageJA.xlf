@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="message" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="MessageList_WindowTitle" resname="MessageList_WindowTitle">
+				<source>Handover messages</source>
+				<target>申し送り</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColDate" resname="MessageList_ColDate">
+				<source>Entered</source>
+				<target>入力日</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColClient" resname="MessageList_ColClient">
+				<source>Client</source>
+				<target>相談者</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColBy" resname="MessageList_ColBy">
+				<source>By</source>
+				<target>入力者</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColContent" resname="MessageList_ColContent">
+				<source>Message</source>
+				<target>内容</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ColDone" resname="MessageList_ColDone">
+				<source>Done</source>
+				<target>完了</target>
+			</trans-unit>
+			<trans-unit id="MessageList_ButtonDone" resname="MessageList_ButtonDone">
+				<source>Mark done</source>
+				<target>完了にする</target>
+			</trans-unit>
+			<trans-unit id="MessageEdit_WindowTitle" resname="MessageEdit_WindowTitle">
+				<source>Handover message</source>
+				<target>申し送り入力</target>
+			</trans-unit>
+			<trans-unit id="MessageEdit_Client" resname="MessageEdit_Client">
+				<source>Client</source>
+				<target>相談者</target>
+			</trans-unit>
+			<trans-unit id="MessageEdit_Content" resname="MessageEdit_Content">
+				<source>Message</source>
+				<target>内容</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

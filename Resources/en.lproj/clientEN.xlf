@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="client" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="ClientList_WindowTitle" resname="ClientList_WindowTitle">
+				<source>Clients</source>
+				<target>Clients</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColID" resname="ClientList_ColID">
+				<source>Client ID</source>
+				<target>Client ID</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColName" resname="ClientList_ColName">
+				<source>Name</source>
+				<target>Name</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColGender" resname="ClientList_ColGender">
+				<source>Gender</source>
+				<target>Gender</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColAge" resname="ClientList_ColAge">
+				<source>Age group</source>
+				<target>Age group</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColResidence" resname="ClientList_ColResidence">
+				<source>Residence</source>
+				<target>Residence</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColContact" resname="ClientList_ColContact">
+				<source>Contact</source>
+				<target>Contact</target>
+			</trans-unit>
+			<trans-unit id="ClientList_ColLast" resname="ClientList_ColLast">
+				<source>Last visit</source>
+				<target>Last visit</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_WindowTitle" resname="ClientEdit_WindowTitle">
+				<source>Client</source>
+				<target>Client</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Name" resname="ClientEdit_Name">
+				<source>Name</source>
+				<target>Name</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Gender" resname="ClientEdit_Gender">
+				<source>Gender</source>
+				<target>Gender</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_AgeGroup" resname="ClientEdit_AgeGroup">
+				<source>Age group</source>
+				<target>Age group</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Occupation" resname="ClientEdit_Occupation">
+				<source>Occupation</source>
+				<target>Occupation</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Residence" resname="ClientEdit_Residence">
+				<source>Residence</source>
+				<target>Residence</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Contact" resname="ClientEdit_Contact">
+				<source>Contact</source>
+				<target>Contact</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Marital" resname="ClientEdit_Marital">
+				<source>Marital status</source>
+				<target>Marital status</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Family" resname="ClientEdit_Family">
+				<source>Family status</source>
+				<target>Family status</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Urgency" resname="ClientEdit_Urgency">
+				<source>Urgency</source>
+				<target>Urgency</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Care" resname="ClientEdit_Care">
+				<source>Care notes</source>
+				<target>Care notes</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Caution" resname="ClientEdit_Caution">
+				<source>Caution</source>
+				<target>Caution</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Attention" resname="ClientEdit_Attention">
+				<source>Needs attention</source>
+				<target>Needs attention</target>
+			</trans-unit>
+			<trans-unit id="ClientEdit_Memo" resname="ClientEdit_Memo">
+				<source>Progress memo</source>
+				<target>Progress memo</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

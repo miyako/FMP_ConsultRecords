@@ -1,0 +1,110 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 420,
+	"windowMinHeight": 240,
+	"windowMaxWidth": 420,
+	"windowMaxHeight": 240,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad",
+		"onUnload"
+	],
+	"windowTitle": ":xliff:Login_WindowTitle",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 420,
+					"height": 60,
+					"class": "band"
+				},
+				"lblTitle": {
+					"type": "text",
+					"text": ":xliff:Login_Title",
+					"left": 20,
+					"top": 20,
+					"width": 380,
+					"height": 28,
+					"textAlign": "center",
+					"fontWeight": "bold",
+					"fontSize": 16,
+					"class": "bandTitle"
+				},
+				"lblSubtitle": {
+					"type": "text",
+					"text": ":xliff:Login_Subtitle",
+					"left": 20,
+					"top": 76,
+					"width": 380,
+					"height": 0,
+					"textAlign": "center"
+				},
+				"lblUser": {
+					"type": "text",
+					"text": ":xliff:Login_UserCode",
+					"left": 40,
+					"top": 110,
+					"width": 100,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"inpUser": {
+					"type": "input",
+					"dataSource": "Form.userCode",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 108,
+					"width": 220,
+					"height": 22,
+					"enterable": true
+				},
+				"lblPass": {
+					"type": "text",
+					"text": ":xliff:Login_Password",
+					"left": 40,
+					"top": 140,
+					"width": 100,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"inpPass": {
+					"type": "input",
+					"dataSource": "Form.password",
+					"dataSourceTypeHint": "text",
+					"left": 150,
+					"top": 138,
+					"width": 220,
+					"height": 22,
+					"enterable": true
+				},
+				"btnLogin": {
+					"type": "button",
+					"text": ":xliff:Login_ButtonLogin",
+					"left": 150,
+					"top": 180,
+					"width": 220,
+					"height": 26,
+					"style": "regular",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnLogin.4dm",
+					"defaultButton": true
+				}
+			}
+		}
+	]
+}

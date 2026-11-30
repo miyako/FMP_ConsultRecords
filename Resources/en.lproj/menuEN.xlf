@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="menu" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="MenuItemRecords" resname="MenuItemRecords">
+				<source>Records</source>
+				<target>Records</target>
+			</trans-unit>
+			<trans-unit id="MenuItemConsultations" resname="MenuItemConsultations">
+				<source>Consultation records</source>
+				<target>Consultation records</target>
+			</trans-unit>
+			<trans-unit id="MenuItemClients" resname="MenuItemClients">
+				<source>Clients</source>
+				<target>Clients</target>
+			</trans-unit>
+			<trans-unit id="MenuItemMessages" resname="MenuItemMessages">
+				<source>Handover messages</source>
+				<target>Handover messages</target>
+			</trans-unit>
+			<trans-unit id="MenuItemMaster" resname="MenuItemMaster">
+				<source>Master settings</source>
+				<target>Master settings</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

@@ -1,0 +1,29 @@
+{
+	"counts": {
+		"users": 3,
+		"clients": 3,
+		"consultations": 6,
+		"messages": 2,
+		"codes": 92,
+		"needs": 77,
+		"responses": 43,
+		"results": 4
+	},
+	"countsOK": true,
+	"firstConsultDate": "2024/03/01",
+	"firstConsultTime": "36000",
+	"datesOK": true,
+	"login": true,
+	"isAdmin": true,
+	"badLogin": true,
+	"sessionUser": "担当　花子",
+	"genderLabels": 4,
+	"needLabels": 77,
+	"resultLabels": 4,
+	"categories": 12,
+	"lookupOK": true,
+	"clientName": "フルカワミチコ",
+	"relationOK": true,
+	"formLoad": true,
+	"pass": true
+}

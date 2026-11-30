@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="main" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Main_WindowTitle" resname="Main_WindowTitle">
+				<source>Consultation Records Management</source>
+				<target>Consultation Records Management</target>
+			</trans-unit>
+			<trans-unit id="Main_User" resname="Main_User">
+				<source>Signed in as {1} ({2})</source>
+				<target>Signed in as {1} ({2})</target>
+			</trans-unit>
+			<trans-unit id="Main_ButtonConsultations" resname="Main_ButtonConsultations">
+				<source>Consultation records</source>
+				<target>Consultation records</target>
+			</trans-unit>
+			<trans-unit id="Main_ButtonClients" resname="Main_ButtonClients">
+				<source>Clients</source>
+				<target>Clients</target>
+			</trans-unit>
+			<trans-unit id="Main_ButtonMessages" resname="Main_ButtonMessages">
+				<source>Handover messages</source>
+				<target>Handover messages</target>
+			</trans-unit>
+			<trans-unit id="Main_ButtonMaster" resname="Main_ButtonMaster">
+				<source>Master settings</source>
+				<target>Master settings</target>
+			</trans-unit>
+			<trans-unit id="Main_Hint" resname="Main_Hint">
+				<source>Use the Records menu to open each window.</source>
+				<target>Use the Records menu to open each window.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
