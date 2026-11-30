@@ -10,7 +10,7 @@ var $file : 4D.File
 $file := Folder(fk database folder).file("Consultation_" + String($entity.ID) + ".pdf")
 $file.parent.create()
 If ($file.exists)
-	$file.remove()  // so the poll below cannot mistake a stale export for success
+	$file.delete()  // so the poll below cannot mistake a stale export for success
 End if
 
 // Destination must be set before the print job opens (error 1009 otherwise).
