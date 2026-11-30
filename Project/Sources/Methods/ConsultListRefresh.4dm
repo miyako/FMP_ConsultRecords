@@ -4,6 +4,7 @@ var $sel : 4D.EntitySelection
 If (Form.searchText = "")
 	$sel := ds.Consultations.all().orderBy("consultDate desc")
 Else
-	$sel := ds.Consultations.query("content :@ or notes :@ or clientID :@ or client.fullName :@"; Form.searchText; Form.searchText; Form.searchText; Form.searchText)
+	// ordinal placeholders; contains-search via @ wildcards in the bound value
+	$sel := ds.Consultations.query("content = :1 or notes = :2 or clientID = :3 or client.fullName = :4"; "@"+Form.searchText+"@"; "@"+Form.searchText+"@"; "@"+Form.searchText+"@"; "@"+Form.searchText+"@")
 End if
 Form.consultations := $sel
