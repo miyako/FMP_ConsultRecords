@@ -32,6 +32,7 @@ SET WINDOW TITLE($title; $win)
 
 DIALOG("Login")  // blocking; the login button ACCEPTs on success
 
-If (Form cancelled)
-	INVOKE ACTION(ak return to design mode)
+If (OK = 1)  // accepted by the login button
+	return
 End if
+INVOKE ACTION(ak return to design mode)
