@@ -106,7 +106,12 @@ FileMaker original, dates/times convert, both singleton classes behave and a
 8. **Print forms must be colour-explicit.** With macOS dark mode,
    `fill: "automatic"` renders white-on-white on paper; the print form pins
    `#FFFFFF` fills and `#000000` stroke.
-9. **4D CSS colours are unquoted** (`fill: #2F5A83;`), unlike form JSON.
+9. **4D CSS colours are unquoted** (`fill: #2F5A83;`), unlike form JSON,
+   and the property set is the form property list, not web CSS: invented
+   `borderWidth`/`borderColor`/`borderStyle: solid` abort the first form
+   open with error `555 (xmlc) CSS parsing error`. The dialog_screenshot
+   capture loop hid this because its output was redirected — check capture
+   logs for `555` before trusting screenshots.
 10. **Deleting the journal of a journaling-enabled data file bricks it**
     ("The correct log file for this data file could not be found"); the
     data file has to be recreated.
