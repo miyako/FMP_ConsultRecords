@@ -4,5 +4,8 @@ var $event : Object
 $event := FORM Event
 Case of
 	: ($event.code = On Load)
-		Form.userInfo := Localized string("Main_User"; cs.UserSession.new().userName; cs.UserSession.new().role)
+		// 21.2 LTS: Localized string takes no substitution parameters -- fill {1}/{2} manually
+		var $sess : Object
+		$sess := cs.UserSession.new()
+		Form.userInfo := Replace string(Replace string(Localized string("Main_User"); "{1}"; $sess.userName); "{2}"; $sess.role)
 End case

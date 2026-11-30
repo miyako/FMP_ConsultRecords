@@ -33,7 +33,7 @@ FORM UNLOAD
 var $i : Integer
 For ($i; 1; 50)
 	If ($file.exists) && ($file.size > 1000)
-		ALERT(Localized string("AlertPDFDone"; $file.platformPath))
+		ALERT(Replace string(Localized string("AlertPDFDone"); "{1}"; $file.platformPath))
 		return
 	End if
 	DELAY PROCESS(Current process; 10)
