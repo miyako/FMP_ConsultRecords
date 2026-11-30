@@ -52,6 +52,11 @@ FileMaker original, dates/times convert, both singleton classes behave and a
 - The FileMaker calculation `c_最終相談日` became a **maintained field**:
   `UpdateClientLastConsult.4dm` rewrites `Clients.lastConsultDate` with
   `max(Consultations.consultDate)` after every save.
+- **Menu bar**: `Project/Sources/menus.json` defines bar #1 (File/Edit/Mode
+  with standard actions — undo, cut, copy, paste, select all — so clipboard
+  editing works in every form). Every hosting worker calls `SET MENU BAR(1)`
+  in `RunForm.4dm`, because a worker process does not inherit the bar that
+  the startup method installed.
 - **Window architecture**: every window is hosted non-modally
   (`DIALOG(form; data; *)`) in its own worker — the startup method only
   hosts the Login window in worker 1, `btnLogin` closes it and hosts Main
