@@ -17,6 +17,7 @@
 	],
 	"windowTitle": ":xliff:ConsultList_WindowTitle",
 	"destination": "listScreen",
+	"method": "method.4dm",
 	"pages": [
 		{
 			"objects": {}
@@ -69,6 +70,7 @@
 				"lbConsultations": {
 					"type": "listbox",
 					"dataSource": "Form.consultations",
+					"listboxType": "collection",
 					"resizingMode": "legacy",
 					"left": 12,
 					"top": 60,

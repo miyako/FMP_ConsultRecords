@@ -17,6 +17,7 @@
 	],
 	"windowTitle": ":xliff:MessageList_WindowTitle",
 	"destination": "listScreen",
+	"method": "method.4dm",
 	"pages": [
 		{
 			"objects": {}
@@ -46,6 +47,7 @@
 				"lbMessages": {
 					"type": "listbox",
 					"dataSource": "Form.messages",
+					"listboxType": "collection",
 					"resizingMode": "legacy",
 					"left": 12,
 					"top": 60,

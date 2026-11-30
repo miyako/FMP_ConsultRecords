@@ -23,3 +23,6 @@ Thumbs.db
 
 # FileMaker source + dumps are reference material
 /source/
+
+# Smoke-test artifacts written next to the data file
+/TestReport.json

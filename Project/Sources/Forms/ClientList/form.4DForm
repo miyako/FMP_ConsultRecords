@@ -17,6 +17,7 @@
 	],
 	"windowTitle": ":xliff:ClientList_WindowTitle",
 	"destination": "listScreen",
+	"method": "method.4dm",
 	"pages": [
 		{
 			"objects": {}
@@ -69,6 +70,7 @@
 				"lbClients": {
 					"type": "listbox",
 					"dataSource": "Form.clients",
+					"listboxType": "collection",
 					"resizingMode": "legacy",
 					"left": 12,
 					"top": 60,

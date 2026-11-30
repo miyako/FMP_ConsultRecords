@@ -1,509 +1,514 @@
 {
-	"_languages": [
-		"en",
-		"ja"
-	],
-	"menu": [
-		[
-			"MenuItemRecords",
-			"Records",
-			"記録"
-		],
-		[
-			"MenuItemConsultations",
-			"Consultation records",
-			"相談記録"
-		],
-		[
-			"MenuItemClients",
-			"Clients",
-			"相談者"
-		],
-		[
-			"MenuItemMessages",
-			"Handover messages",
-			"申し送り"
-		],
-		[
-			"MenuItemMaster",
-			"Master settings",
-			"マスタ設定"
-		]
-	],
-	"login": [
-		[
-			"Login_WindowTitle",
-			"Login",
-			"ログイン"
-		],
-		[
-			"Login_Title",
-			"Consultation Records Management",
-			"相談記録管理"
-		],
-		[
-			"Login_Subtitle",
-			"Sign in to continue",
-			"ログインしてください"
-		],
-		[
-			"Login_UserCode",
-			"User code",
-			"ユーザーCo"
-		],
-		[
-			"Login_Password",
-			"Password",
-			"パスワード"
-		],
-		[
-			"Login_ButtonLogin",
-			"Log in",
-			"ログイン"
-		],
-		[
-			"AlertLoginFailed",
-			"User code or password is incorrect, or the account is inactive.",
-			"ユーザーCoまたはパスワードが正しくないか、無効なアカウントです。"
-		],
-		[
-			"AlertButtonOK",
-			"OK",
-			"OK"
-		]
-	],
-	"main": [
-		[
-			"Main_WindowTitle",
-			"Consultation Records Management",
-			"相談記録管理"
-		],
-		[
-			"Main_User",
-			"Signed in as {1} ({2})",
-			"{1}（{2}）でログイン中"
-		],
-		[
-			"Main_ButtonConsultations",
-			"Consultation records",
-			"相談記録"
-		],
-		[
-			"Main_ButtonClients",
-			"Clients",
-			"相談者"
-		],
-		[
-			"Main_ButtonMessages",
-			"Handover messages",
-			"申し送り"
-		],
-		[
-			"Main_ButtonMaster",
-			"Master settings",
-			"マスタ設定"
-		],
-		[
-			"Main_Hint",
-			"Use the Records menu to open each window.",
-			"「記録」メニューから各画面を開けます。"
-		]
-	],
-	"consult": [
-		[
-			"ConsultList_WindowTitle",
-			"Consultation records",
-			"相談記録"
-		],
-		[
-			"ConsultList_Search",
-			"Search",
-			"検索"
-		],
-		[
-			"ConsultList_ButtonNew",
-			"New",
-			"新規"
-		],
-		[
-			"ConsultList_ButtonEdit",
-			"Edit",
-			"編集"
-		],
-		[
-			"ConsultList_ButtonPDF",
-			"Export PDF",
-			"PDF出力"
-		],
-		[
-			"ConsultList_ButtonClose",
-			"Close",
-			"閉じる"
-		],
-		[
-			"ConsultList_ColDate",
-			"Date",
-			"相談日"
-		],
-		[
-			"ConsultList_ColClient",
-			"Client",
-			"相談者"
-		],
-		[
-			"ConsultList_ColName",
-			"Name",
-			"氏名"
-		],
-		[
-			"ConsultList_ColForm",
-			"Form",
-			"形態"
-		],
-		[
-			"ConsultList_ColNeeds",
-			"Needs",
-			"相談ニーズ"
-		],
-		[
-			"ConsultList_ColContent",
-			"Content",
-			"相談内容"
-		],
-		[
-			"ConsultList_ColResult",
-			"Result",
-			"対応結果"
-		],
-		[
-			"AlertSelectRecord",
-			"Select a record first.",
-			"対象レコードを選択してください。"
-		],
-		[
-			"ConsultEdit_WindowTitle",
-			"Consultation record",
-			"相談記録入力"
-		],
-		[
-			"ConsultEdit_SectionRecord",
-			"Consultation",
-			"相談記録"
-		],
-		[
-			"ConsultEdit_Client",
-			"Client",
-			"相談者"
-		],
-		[
-			"ConsultEdit_Date",
-			"Date",
-			"相談日"
-		],
-		[
-			"ConsultEdit_TimeFrom",
-			"From",
-			"開始"
-		],
-		[
-			"ConsultEdit_TimeTo",
-			"To",
-			"終了"
-		],
-		[
-			"ConsultEdit_Form",
-			"Form",
-			"形態"
-		],
-		[
-			"ConsultEdit_Visit",
-			"Visit",
-			"相談回数"
-		],
-		[
-			"ConsultEdit_Route",
-			"Route",
-			"相談経路"
-		],
-		[
-			"ConsultEdit_Staff",
-			"Staff",
-			"担当者"
-		],
-		[
-			"ConsultEdit_Content",
-			"Content",
-			"相談内容"
-		],
-		[
-			"ConsultEdit_Needs",
-			"Consultation needs",
-			"相談ニーズ"
-		],
-		[
-			"ConsultEdit_NeedsMain",
-			"Needs (main)",
-			"相談ニーズ（主）"
-		],
-		[
-			"ConsultEdit_NeedsSub",
-			"Needs (sub)",
-			"相談ニーズ（副）"
-		],
-		[
-			"ConsultEdit_Response",
-			"Response",
-			"対応内容"
-		],
-		[
-			"ConsultEdit_ResponseMain",
-			"Response (main)",
-			"対応内容（主）"
-		],
-		[
-			"ConsultEdit_ResponseSub",
-			"Response (sub)",
-			"対応内容（副）"
-		],
-		[
-			"ConsultEdit_Result",
-			"Result",
-			"対応結果"
-		],
-		[
-			"ConsultEdit_Notes",
-			"Notes",
-			"特記事項"
-		],
-		[
-			"ConsultEdit_ButtonOK",
-			"Save",
-			"保存"
-		],
-		[
-			"ConsultEdit_ButtonCancel",
-			"Cancel",
-			"キャンセル"
-		],
-		[
-			"AlertSelectClient",
-			"Select a client.",
-			"相談者を選択してください。"
-		],
-		[
-			"AlertSaved",
-			"Saved.",
-			"保存しました。"
-		]
-	],
-	"client": [
-		[
-			"ClientList_WindowTitle",
-			"Clients",
-			"相談者"
-		],
-		[
-			"ClientList_ColID",
-			"Client ID",
-			"相談者ID"
-		],
-		[
-			"ClientList_ColName",
-			"Name",
-			"氏名"
-		],
-		[
-			"ClientList_ColGender",
-			"Gender",
-			"性別"
-		],
-		[
-			"ClientList_ColAge",
-			"Age group",
-			"年代"
-		],
-		[
-			"ClientList_ColResidence",
-			"Residence",
-			"居住地"
-		],
-		[
-			"ClientList_ColContact",
-			"Contact",
-			"連絡先"
-		],
-		[
-			"ClientList_ColLast",
-			"Last visit",
-			"最終相談日"
-		],
-		[
-			"ClientEdit_WindowTitle",
-			"Client",
-			"相談者入力"
-		],
-		[
-			"ClientEdit_Name",
-			"Name",
-			"氏名"
-		],
-		[
-			"ClientEdit_Gender",
-			"Gender",
-			"性別"
-		],
-		[
-			"ClientEdit_AgeGroup",
-			"Age group",
-			"年代"
-		],
-		[
-			"ClientEdit_Occupation",
-			"Occupation",
-			"職業"
-		],
-		[
-			"ClientEdit_Residence",
-			"Residence",
-			"居住地"
-		],
-		[
-			"ClientEdit_Contact",
-			"Contact",
-			"連絡先"
-		],
-		[
-			"ClientEdit_Marital",
-			"Marital status",
-			"婚姻状況"
-		],
-		[
-			"ClientEdit_Family",
-			"Family status",
-			"家族状況"
-		],
-		[
-			"ClientEdit_Urgency",
-			"Urgency",
-			"緊急度"
-		],
-		[
-			"ClientEdit_Care",
-			"Care notes",
-			"対応上の配慮"
-		],
-		[
-			"ClientEdit_Caution",
-			"Caution",
-			"注意人物"
-		],
-		[
-			"ClientEdit_Attention",
-			"Needs attention",
-			"要注意"
-		],
-		[
-			"ClientEdit_Memo",
-			"Progress memo",
-			"進捗メモ"
-		]
-	],
-	"message": [
-		[
-			"MessageList_WindowTitle",
-			"Handover messages",
-			"申し送り"
-		],
-		[
-			"MessageList_ColDate",
-			"Entered",
-			"入力日"
-		],
-		[
-			"MessageList_ColClient",
-			"Client",
-			"相談者"
-		],
-		[
-			"MessageList_ColBy",
-			"By",
-			"入力者"
-		],
-		[
-			"MessageList_ColContent",
-			"Message",
-			"内容"
-		],
-		[
-			"MessageList_ColDone",
-			"Done",
-			"完了"
-		],
-		[
-			"MessageList_ButtonDone",
-			"Mark done",
-			"完了にする"
-		],
-		[
-			"MessageEdit_WindowTitle",
-			"Handover message",
-			"申し送り入力"
-		],
-		[
-			"MessageEdit_Client",
-			"Client",
-			"相談者"
-		],
-		[
-			"MessageEdit_Content",
-			"Message",
-			"内容"
-		]
-	],
-	"master": [
-		[
-			"MasterList_WindowTitle",
-			"Master settings",
-			"マスタ設定"
-		],
-		[
-			"MasterList_ColCategory",
-			"Category",
-			"項目"
-		],
-		[
-			"MasterList_ColCode",
-			"Code",
-			"Co"
-		],
-		[
-			"MasterList_ColContent",
-			"Content",
-			"内容"
-		],
-		[
-			"MasterList_ColNote",
-			"Note",
-			"備考"
-		]
-	],
-	"print": [
-		[
-			"Print_Title",
-			"Consultation record",
-			"相談記録"
-		]
-	],
-	"alerts": [
-		[
-			"AlertPDFDone",
-			"PDF written to {1}",
-			"PDFを出力しました: {1}"
-		],
-		[
-			"AlertPDFFailed",
-			"PDF export failed.",
-			"PDF出力に失敗しました。"
-		]
-	]
+ "_languages": [
+  "en",
+  "ja"
+ ],
+ "menu": [
+  [
+   "MenuItemRecords",
+   "Records",
+   "記録"
+  ],
+  [
+   "MenuItemConsultations",
+   "Consultation records",
+   "相談記録"
+  ],
+  [
+   "MenuItemClients",
+   "Clients",
+   "相談者"
+  ],
+  [
+   "MenuItemMessages",
+   "Handover messages",
+   "申し送り"
+  ],
+  [
+   "MenuItemMaster",
+   "Master settings",
+   "マスタ設定"
+  ]
+ ],
+ "login": [
+  [
+   "Login_WindowTitle",
+   "Login",
+   "ログイン"
+  ],
+  [
+   "Login_Title",
+   "Consultation Records Management",
+   "相談記録管理"
+  ],
+  [
+   "Login_Subtitle",
+   "Sign in to continue",
+   "ログインしてください"
+  ],
+  [
+   "Login_UserCode",
+   "User code",
+   "ユーザーCo"
+  ],
+  [
+   "Login_Password",
+   "Password",
+   "パスワード"
+  ],
+  [
+   "Login_ButtonLogin",
+   "Log in",
+   "ログイン"
+  ],
+  [
+   "AlertLoginFailed",
+   "User code or password is incorrect, or the account is inactive.",
+   "ユーザーCoまたはパスワードが正しくないか、無効なアカウントです。"
+  ],
+  [
+   "AlertButtonOK",
+   "OK",
+   "OK"
+  ]
+ ],
+ "main": [
+  [
+   "Main_WindowTitle",
+   "Consultation Records Management",
+   "相談記録管理"
+  ],
+  [
+   "Main_User",
+   "Signed in as {1} ({2})",
+   "{1}（{2}）でログイン中"
+  ],
+  [
+   "Main_ButtonConsultations",
+   "Consultation records",
+   "相談記録"
+  ],
+  [
+   "Main_ButtonClients",
+   "Clients",
+   "相談者"
+  ],
+  [
+   "Main_ButtonMessages",
+   "Handover messages",
+   "申し送り"
+  ],
+  [
+   "Main_ButtonMaster",
+   "Master settings",
+   "マスタ設定"
+  ],
+  [
+   "Main_Hint",
+   "Use the Records menu to open each window.",
+   "「記録」メニューから各画面を開けます。"
+  ]
+ ],
+ "consult": [
+  [
+   "ConsultList_WindowTitle",
+   "Consultation records",
+   "相談記録"
+  ],
+  [
+   "ConsultList_Search",
+   "Search",
+   "検索"
+  ],
+  [
+   "ConsultList_ButtonNew",
+   "New",
+   "新規"
+  ],
+  [
+   "ConsultList_ButtonEdit",
+   "Edit",
+   "編集"
+  ],
+  [
+   "ConsultList_ButtonPDF",
+   "Export PDF",
+   "PDF出力"
+  ],
+  [
+   "ConsultList_ButtonClose",
+   "Close",
+   "閉じる"
+  ],
+  [
+   "ConsultList_ColDate",
+   "Date",
+   "相談日"
+  ],
+  [
+   "ConsultList_ColClient",
+   "Client",
+   "相談者"
+  ],
+  [
+   "ConsultList_ColName",
+   "Name",
+   "氏名"
+  ],
+  [
+   "ConsultList_ColForm",
+   "Form",
+   "形態"
+  ],
+  [
+   "ConsultList_ColNeeds",
+   "Needs",
+   "相談ニーズ"
+  ],
+  [
+   "ConsultList_ColContent",
+   "Content",
+   "相談内容"
+  ],
+  [
+   "ConsultList_ColResult",
+   "Result",
+   "対応結果"
+  ],
+  [
+   "AlertSelectRecord",
+   "Select a record first.",
+   "対象レコードを選択してください。"
+  ],
+  [
+   "ConsultEdit_WindowTitle",
+   "Consultation record",
+   "相談記録入力"
+  ],
+  [
+   "ConsultEdit_SectionRecord",
+   "Consultation",
+   "相談記録"
+  ],
+  [
+   "ConsultEdit_Client",
+   "Client",
+   "相談者"
+  ],
+  [
+   "ConsultEdit_Date",
+   "Date",
+   "相談日"
+  ],
+  [
+   "ConsultEdit_TimeFrom",
+   "From",
+   "開始"
+  ],
+  [
+   "ConsultEdit_TimeTo",
+   "To",
+   "終了"
+  ],
+  [
+   "ConsultEdit_Form",
+   "Form",
+   "形態"
+  ],
+  [
+   "ConsultEdit_Visit",
+   "Visit",
+   "相談回数"
+  ],
+  [
+   "ConsultEdit_Route",
+   "Route",
+   "相談経路"
+  ],
+  [
+   "ConsultEdit_Staff",
+   "Staff",
+   "担当者"
+  ],
+  [
+   "ConsultEdit_Content",
+   "Content",
+   "相談内容"
+  ],
+  [
+   "ConsultEdit_Needs",
+   "Consultation needs",
+   "相談ニーズ"
+  ],
+  [
+   "ConsultEdit_NeedsMain",
+   "Needs (main)",
+   "相談ニーズ（主）"
+  ],
+  [
+   "ConsultEdit_NeedsSub",
+   "Needs (sub)",
+   "相談ニーズ（副）"
+  ],
+  [
+   "ConsultEdit_Response",
+   "Response",
+   "対応内容"
+  ],
+  [
+   "ConsultEdit_ResponseMain",
+   "Response (main)",
+   "対応内容（主）"
+  ],
+  [
+   "ConsultEdit_ResponseSub",
+   "Response (sub)",
+   "対応内容（副）"
+  ],
+  [
+   "ConsultEdit_Result",
+   "Result",
+   "対応結果"
+  ],
+  [
+   "ConsultEdit_Notes",
+   "Notes",
+   "特記事項"
+  ],
+  [
+   "ConsultEdit_ButtonOK",
+   "Save",
+   "保存"
+  ],
+  [
+   "ConsultEdit_ButtonCancel",
+   "Cancel",
+   "キャンセル"
+  ],
+  [
+   "AlertSelectClient",
+   "Select a client.",
+   "相談者を選択してください。"
+  ],
+  [
+   "AlertSaved",
+   "Saved.",
+   "保存しました。"
+  ]
+ ],
+ "client": [
+  [
+   "ClientList_WindowTitle",
+   "Clients",
+   "相談者"
+  ],
+  [
+   "ClientList_ColID",
+   "Client ID",
+   "相談者ID"
+  ],
+  [
+   "ClientList_ColName",
+   "Name",
+   "氏名"
+  ],
+  [
+   "ClientList_ColGender",
+   "Gender",
+   "性別"
+  ],
+  [
+   "ClientList_ColAge",
+   "Age group",
+   "年代"
+  ],
+  [
+   "ClientList_ColResidence",
+   "Residence",
+   "居住地"
+  ],
+  [
+   "ClientList_ColContact",
+   "Contact",
+   "連絡先"
+  ],
+  [
+   "ClientList_ColLast",
+   "Last visit",
+   "最終相談日"
+  ],
+  [
+   "ClientEdit_WindowTitle",
+   "Client",
+   "相談者入力"
+  ],
+  [
+   "ClientEdit_Name",
+   "Name",
+   "氏名"
+  ],
+  [
+   "ClientEdit_Gender",
+   "Gender",
+   "性別"
+  ],
+  [
+   "ClientEdit_AgeGroup",
+   "Age group",
+   "年代"
+  ],
+  [
+   "ClientEdit_Occupation",
+   "Occupation",
+   "職業"
+  ],
+  [
+   "ClientEdit_Residence",
+   "Residence",
+   "居住地"
+  ],
+  [
+   "ClientEdit_Contact",
+   "Contact",
+   "連絡先"
+  ],
+  [
+   "ClientEdit_Marital",
+   "Marital status",
+   "婚姻状況"
+  ],
+  [
+   "ClientEdit_Family",
+   "Family status",
+   "家族状況"
+  ],
+  [
+   "ClientEdit_Urgency",
+   "Urgency",
+   "緊急度"
+  ],
+  [
+   "ClientEdit_Care",
+   "Care notes",
+   "対応上の配慮"
+  ],
+  [
+   "ClientEdit_Caution",
+   "Caution",
+   "注意人物"
+  ],
+  [
+   "ClientEdit_Attention",
+   "Needs attention",
+   "要注意"
+  ],
+  [
+   "ClientEdit_Memo",
+   "Progress memo",
+   "進捗メモ"
+  ]
+ ],
+ "message": [
+  [
+   "MessageList_WindowTitle",
+   "Handover messages",
+   "申し送り"
+  ],
+  [
+   "MessageList_ColDate",
+   "Entered",
+   "入力日"
+  ],
+  [
+   "MessageList_ColClient",
+   "Client",
+   "相談者"
+  ],
+  [
+   "MessageList_ColBy",
+   "By",
+   "入力者"
+  ],
+  [
+   "MessageList_ColContent",
+   "Message",
+   "内容"
+  ],
+  [
+   "MessageList_ColDone",
+   "Done",
+   "完了"
+  ],
+  [
+   "MessageList_ButtonDone",
+   "Mark done",
+   "完了にする"
+  ],
+  [
+   "MessageEdit_WindowTitle",
+   "Handover message",
+   "申し送り入力"
+  ],
+  [
+   "MessageEdit_Client",
+   "Client",
+   "相談者"
+  ],
+  [
+   "MessageEdit_Content",
+   "Message",
+   "内容"
+  ]
+ ],
+ "master": [
+  [
+   "MasterList_WindowTitle",
+   "Master settings",
+   "マスタ設定"
+  ],
+  [
+   "MasterList_ColCategory",
+   "Category",
+   "項目"
+  ],
+  [
+   "MasterList_ColCode",
+   "Code",
+   "コード"
+  ],
+  [
+   "MasterList_ColContent",
+   "Content",
+   "内容"
+  ],
+  [
+   "MasterList_ColNote",
+   "Note",
+   "備考"
+  ],
+  [
+   "MasterList_All",
+   "All categories",
+   "すべての項目"
+  ]
+ ],
+ "print": [
+  [
+   "Print_Title",
+   "Consultation record",
+   "相談記録"
+  ]
+ ],
+ "alerts": [
+  [
+   "AlertPDFDone",
+   "PDF written to {1}",
+   "PDFを出力しました: {1}"
+  ],
+  [
+   "AlertPDFFailed",
+   "PDF export failed.",
+   "PDF出力に失敗しました。"
+  ]
+ ]
 }

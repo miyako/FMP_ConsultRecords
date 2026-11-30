@@ -17,6 +17,7 @@
 	],
 	"windowTitle": ":xliff:Login_WindowTitle",
 	"destination": "detailScreen",
+	"method": "method.4dm",
 	"pages": [
 		{
 			"objects": {}

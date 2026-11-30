@@ -22,6 +22,10 @@
 				<source>Note</source>
 				<target>Note</target>
 			</trans-unit>
+			<trans-unit id="MasterList_All" resname="MasterList_All">
+				<source>All categories</source>
+				<target>All categories</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

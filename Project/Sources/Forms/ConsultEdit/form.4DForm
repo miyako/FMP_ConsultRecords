@@ -17,6 +17,7 @@
 	],
 	"windowTitle": ":xliff:ConsultEdit_WindowTitle",
 	"destination": "detailScreen",
+	"method": "method.4dm",
 	"pages": [
 		{
 			"objects": {}
@@ -29,7 +30,7 @@
 					"top": 0,
 					"width": 900,
 					"height": 700,
-					"class": "panel"
+					"fill": "automatic"
 				},
 				"secRecord": {
 					"type": "text",

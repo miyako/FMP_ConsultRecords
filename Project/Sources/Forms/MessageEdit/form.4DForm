@@ -17,6 +17,7 @@
 	],
 	"windowTitle": ":xliff:MessageEdit_WindowTitle",
 	"destination": "detailScreen",
+	"method": "method.4dm",
 	"pages": [
 		{
 			"objects": {}
@@ -29,7 +30,7 @@
 					"top": 0,
 					"width": 620,
 					"height": 360,
-					"class": "panel"
+					"fill": "automatic"
 				},
 				"lblClient": {
 					"type": "text",

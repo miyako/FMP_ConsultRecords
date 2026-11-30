@@ -26,6 +26,9 @@ def form(name, title_id, destination="detailScreen", width=800, height=600,
         "events": list(events),
         "windowTitle": ":xliff:%s" % title_id,
         "destination": destination,
+        # binding the form method requires this explicit property; a bare
+        # method.4dm file at the conventional path is silently never invoked
+        "method": "method.4dm",
         "pages": [{"objects": {}}] + (pages if pages is not None else [{"objects": {}}]),
     }
 
@@ -167,6 +170,9 @@ def listbox(name, x, y, w, h, source, columns, row_height=22, css=None, current=
     o = {
         "type": "listbox",
         "dataSource": source,
+        # entity-selection/collection listboxes MUST declare this; without it
+        # the listbox stays array-based and silently shows no rows
+        "listboxType": "collection",
         "resizingMode": "legacy",
         "left": x,
         "top": y,
@@ -270,7 +276,7 @@ def build_consult_edit():
     objs = doc["pages"][1]["objects"]
     o = objs
     y = 16
-    o.update(dict([rectangle("bg", 0, 0, 900, 700, css="panel")]))
+    o.update(dict([rectangle("bg", 0, 0, 900, 700, fill="automatic")]))
     # section: record basics
     o.update(dict([text("secRecord", 20, y, 860, 24, "ConsultEdit_SectionRecord", align="left", bold=True, size=13, css="section")]))
     y += 36
@@ -365,7 +371,7 @@ def build_client_edit():
     doc = form("ClientEdit", "ClientEdit_WindowTitle", "detailScreen", 640, 600)
     objs = doc["pages"][1]["objects"]
     o = objs
-    o.update(dict([rectangle("bg", 0, 0, 640, 600, css="panel")]))
+    o.update(dict([rectangle("bg", 0, 0, 640, 600, fill="automatic")]))
     y = 20
     o.update(dict([text("lblID", 20, y, 140, 20, "ClientList_ColID"),
                    input("inpID", 170, y - 2, 160, 24, "Form.clientID")]))
@@ -441,7 +447,7 @@ def build_message_edit():
     doc = form("MessageEdit", "MessageEdit_WindowTitle", "detailScreen", 620, 360)
     objs = doc["pages"][1]["objects"]
     o = objs
-    o.update(dict([rectangle("bg", 0, 0, 620, 360, css="panel")]))
+    o.update(dict([rectangle("bg", 0, 0, 620, 360, fill="automatic")]))
     y = 20
     o.update(dict([text("lblClient", 20, y, 120, 20, "MessageEdit_Client"),
                    dropdown("dropClient", 150, y - 2, 300, 24, "Form.clientDrop")]))
@@ -479,9 +485,17 @@ def build_master_list():
 # Consultation print layout (A4 portrait, 595 x 842 pt)
 # ---------------------------------------------------------------------------
 def build_consult_print():
-    doc = form("ConsultPrint", "Print_Title", "detailPrinter", 595, 842, events=("onLoad",))
+    doc = form("ConsultPrint", "Print_Title", "detailPrinter", 595, 760, events=("onLoad",))
+    # print-area markers: without them the detail area is zero-height and the
+    # PDF prints blank (4dform form-concepts.md "Markers"); keep the form
+    # inside the printable area (~18pt offset, break near the paper bottom).
+    doc["markerHeader"] = 0
+    doc["markerBody"] = 640
     objs = doc["pages"][1]["objects"]
     o = objs
+    # print forms must be colour-explicit: "automatic" adapts to dark mode,
+    # which would print white text on a white page.
+    o.update(dict([rectangle("bg", 0, 0, 595, 760, fill="#FFFFFF")]))
     o.update(dict([text("prtTitle", 40, 40, 515, 24, "Print_Title", align="center", bold=True, size=15)]))
     y = 90
     fields = [
@@ -505,6 +519,11 @@ def build_consult_print():
     o.update(dict([text("lblPrtNotes", 40, y, 100, 18, "ConsultEdit_Notes")]))
     o.update(dict([input("prtNotes", 150, y, 405, 120, "Form.prtNotes",
                          hint="text", enterable=False, multiline=True, wordwrap=True)]))
+    # force dark text on every printed object (dark-mode default text is white)
+    for name, obj in o.items():
+        if name != "bg" and obj.get("type") in ("text", "input"):
+            obj["stroke"] = "#000000"
+            obj["fill"] = "#FFFFFF"
     write_form("ConsultPrint", doc)
 
 

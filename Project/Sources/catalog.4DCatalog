@@ -1,680 +1,662 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
-<base name="FMP_ConsultRecords" uuid="B0000000000000000000000000000001" collation_locale="ja-jp">
-  <schema name="DEFAULT_SCHEMA"/>
-
-  <table name="Users" uuid="A0010000000000000000000000000000" id="1">
-    <field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="userCode" uuid="F0010002000000000000000000000000" type="10" limiting_length="10" unique="true" not_null="true" id="2">
-      <field_extra>
-        <comment format="text">ユーザーCo</comment>
-      </field_extra>
-    </field>
-    <field name="userName" uuid="F0010003000000000000000000000000" type="10" limiting_length="80" id="3">
-      <field_extra>
-        <comment format="text">ユーザー名</comment>
-      </field_extra>
-    </field>
-    <field name="activeFlag" uuid="F0010004000000000000000000000000" type="10" limiting_length="10" id="4">
-      <field_extra>
-        <comment format="text">有効フラグ（有効/無効）</comment>
-      </field_extra>
-    </field>
-    <field name="role" uuid="F0010005000000000000000000000000" type="10" limiting_length="20" id="5">
-      <field_extra>
-        <comment format="text">権限（管理者/一般）</comment>
-      </field_extra>
-    </field>
-    <field name="password" uuid="F0010006000000000000000000000000" type="10" limiting_length="40" id="6">
-      <field_extra>
-        <comment format="text">パスワード</comment>
-      </field_extra>
-    </field>
-    <field name="note" uuid="F0010007000000000000000000000000" type="14" id="7">
-      <field_extra>
-        <comment format="text">備考</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">ユーザーマスタ</comment>
-    </table_extra>
-  </table>
-
-  <table name="Clients" uuid="A0020000000000000000000000000000" id="2">
-    <field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="clientID" uuid="F0020002000000000000000000000000" type="10" limiting_length="20" unique="true" not_null="true" id="2">
-      <field_extra>
-        <comment format="text">相談者ID（M230001 形式）</comment>
-      </field_extra>
-    </field>
-    <field name="fullName" uuid="F0020003000000000000000000000000" type="10" limiting_length="80" id="3">
-      <field_extra>
-        <comment format="text">氏名</comment>
-      </field_extra>
-    </field>
-    <field name="genderCode" uuid="F0020004000000000000000000000000" type="10" limiting_length="4" id="4">
-      <field_extra>
-        <comment format="text">性別Co</comment>
-      </field_extra>
-    </field>
-    <field name="gender" uuid="F0020005000000000000000000000000" type="10" limiting_length="40" id="5">
-      <field_extra>
-        <comment format="text">性別</comment>
-      </field_extra>
-    </field>
-    <field name="ageGroupCode" uuid="F0020006000000000000000000000000" type="10" limiting_length="4" id="6">
-      <field_extra>
-        <comment format="text">年代Co</comment>
-      </field_extra>
-    </field>
-    <field name="ageGroup" uuid="F0020007000000000000000000000000" type="10" limiting_length="40" id="7">
-      <field_extra>
-        <comment format="text">年代</comment>
-      </field_extra>
-    </field>
-    <field name="occupationCode" uuid="F0020008000000000000000000000000" type="10" limiting_length="4" id="8">
-      <field_extra>
-        <comment format="text">職業Co</comment>
-      </field_extra>
-    </field>
-    <field name="occupation" uuid="F0020009000000000000000000000000" type="10" limiting_length="80" id="9">
-      <field_extra>
-        <comment format="text">職業</comment>
-      </field_extra>
-    </field>
-    <field name="residenceCode" uuid="F0020010000000000000000000000000" type="10" limiting_length="4" id="10">
-      <field_extra>
-        <comment format="text">居住地Co</comment>
-      </field_extra>
-    </field>
-    <field name="residence" uuid="F0020011000000000000000000000000" type="10" limiting_length="80" id="11">
-      <field_extra>
-        <comment format="text">居住地</comment>
-      </field_extra>
-    </field>
-    <field name="contact" uuid="F0020012000000000000000000000000" type="10" limiting_length="40" id="12">
-      <field_extra>
-        <comment format="text">連絡先</comment>
-      </field_extra>
-    </field>
-    <field name="maritalStatusCode" uuid="F0020013000000000000000000000000" type="10" limiting_length="4" id="13">
-      <field_extra>
-        <comment format="text">婚姻状況Co</comment>
-      </field_extra>
-    </field>
-    <field name="maritalStatus" uuid="F0020014000000000000000000000000" type="10" limiting_length="40" id="14">
-      <field_extra>
-        <comment format="text">婚姻状況</comment>
-      </field_extra>
-    </field>
-    <field name="familyStatusCode" uuid="F0020015000000000000000000000000" type="10" limiting_length="4" id="15">
-      <field_extra>
-        <comment format="text">家族状況Co</comment>
-      </field_extra>
-    </field>
-    <field name="familyStatus" uuid="F0020016000000000000000000000000" type="10" limiting_length="80" id="16">
-      <field_extra>
-        <comment format="text">家族状況</comment>
-      </field_extra>
-    </field>
-    <field name="fiscalYear" uuid="F0020017000000000000000000000000" type="3" id="17">
-      <field_extra>
-        <comment format="text">年度</comment>
-      </field_extra>
-    </field>
-    <field name="clientNo" uuid="F0020018000000000000000000000000" type="3" id="18">
-      <field_extra>
-        <comment format="text">No（年度内連番）</comment>
-      </field_extra>
-    </field>
-    <field name="status" uuid="F0020019000000000000000000000000" type="10" limiting_length="20" id="19">
-      <field_extra>
-        <comment format="text">ステータス（確定）</comment>
-      </field_extra>
-    </field>
-    <field name="cautionNote" uuid="F0020020000000000000000000000000" type="14" id="20">
-      <field_extra>
-        <comment format="text">注意人物</comment>
-      </field_extra>
-    </field>
-    <field name="attentionFlag" uuid="F0020021000000000000000000000000" type="1" id="21">
-      <field_extra>
-        <comment format="text">要注意</comment>
-      </field_extra>
-    </field>
-    <field name="careNote" uuid="F0020022000000000000000000000000" type="14" id="22">
-      <field_extra>
-        <comment format="text">対応上の配慮</comment>
-      </field_extra>
-    </field>
-    <field name="progressMemo" uuid="F0020023000000000000000000000000" type="14" id="23">
-      <field_extra>
-        <comment format="text">進捗メモ</comment>
-      </field_extra>
-    </field>
-    <field name="urgency" uuid="F0020024000000000000000000000000" type="10" limiting_length="10" id="24">
-      <field_extra>
-        <comment format="text">緊急度（高/中/低）</comment>
-      </field_extra>
-    </field>
-    <field name="lastConsultDate" uuid="F0020025000000000000000000000000" type="8" id="25">
-      <field_extra>
-        <comment format="text">最終相談日（保存時に更新）</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">相談者属性マスタ</comment>
-    </table_extra>
-  </table>
-
-  <table name="Consultations" uuid="A0030000000000000000000000000000" id="3">
-    <field name="ID" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="clientID" uuid="F0030002000000000000000000000000" type="10" limiting_length="20" not_null="true" id="2">
-      <field_extra>
-        <comment format="text">相談者ID（FK → Clients.clientID）</comment>
-      </field_extra>
-    </field>
-    <field name="staffCode" uuid="F0030003000000000000000000000000" type="10" limiting_length="10" id="3">
-      <field_extra>
-        <comment format="text">担当者Co（FK → Users.userCode）</comment>
-      </field_extra>
-    </field>
-    <field name="staffName" uuid="F0030004000000000000000000000000" type="10" limiting_length="80" id="4">
-      <field_extra>
-        <comment format="text">担当者名</comment>
-      </field_extra>
-    </field>
-    <field name="formCode" uuid="F0030005000000000000000000000000" type="10" limiting_length="4" id="5">
-      <field_extra>
-        <comment format="text">形態Co</comment>
-      </field_extra>
-    </field>
-    <field name="form" uuid="F0030006000000000000000000000000" type="10" limiting_length="40" id="6">
-      <field_extra>
-        <comment format="text">形態</comment>
-      </field_extra>
-    </field>
-    <field name="consultDate" uuid="F0030007000000000000000000000000" type="8" id="7">
-      <field_extra>
-        <comment format="text">相談日</comment>
-      </field_extra>
-    </field>
-    <field name="timeFrom" uuid="F0030008000000000000000000000000" type="9" id="8">
-      <field_extra>
-        <comment format="text">相談時間From</comment>
-      </field_extra>
-    </field>
-    <field name="timeTo" uuid="F0030009000000000000000000000000" type="9" id="9">
-      <field_extra>
-        <comment format="text">相談時間To</comment>
-      </field_extra>
-    </field>
-    <field name="visitCountCode" uuid="F0030010000000000000000000000000" type="10" limiting_length="4" id="10">
-      <field_extra>
-        <comment format="text">相談回数Co</comment>
-      </field_extra>
-    </field>
-    <field name="visitCount" uuid="F0030011000000000000000000000000" type="10" limiting_length="20" id="11">
-      <field_extra>
-        <comment format="text">相談回数</comment>
-      </field_extra>
-    </field>
-    <field name="routeCode" uuid="F0030012000000000000000000000000" type="10" limiting_length="4" id="12">
-      <field_extra>
-        <comment format="text">相談経路Co</comment>
-      </field_extra>
-    </field>
-    <field name="route" uuid="F0030013000000000000000000000000" type="10" limiting_length="80" id="13">
-      <field_extra>
-        <comment format="text">相談経路</comment>
-      </field_extra>
-    </field>
-    <field name="content" uuid="F0030014000000000000000000000000" type="14" id="14">
-      <field_extra>
-        <comment format="text">相談内容</comment>
-      </field_extra>
-    </field>
-    <field name="needsMainCode" uuid="F0030015000000000000000000000000" type="10" limiting_length="4" id="15">
-      <field_extra>
-        <comment format="text">相談ニーズ大分類Co_Main</comment>
-      </field_extra>
-    </field>
-    <field name="needsMain" uuid="F0030016000000000000000000000000" type="10" limiting_length="80" id="16">
-      <field_extra>
-        <comment format="text">相談ニーズ大分類_Main</comment>
-      </field_extra>
-    </field>
-    <field name="needsSubCode" uuid="F0030017000000000000000000000000" type="10" limiting_length="4" id="17">
-      <field_extra>
-        <comment format="text">相談ニーズ小分類Co_Main</comment>
-      </field_extra>
-    </field>
-    <field name="needsSub" uuid="F0030018000000000000000000000000" type="10" limiting_length="120" id="18">
-      <field_extra>
-        <comment format="text">相談ニーズ小分類_Main</comment>
-      </field_extra>
-    </field>
-    <field name="needsSubMainCode" uuid="F0030019000000000000000000000000" type="10" limiting_length="4" id="19">
-      <field_extra>
-        <comment format="text">相談ニーズ大分類Co_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="needsSubMain" uuid="F0030020000000000000000000000000" type="10" limiting_length="80" id="20">
-      <field_extra>
-        <comment format="text">相談ニーズ大分類_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="needsSubSubCode" uuid="F0030021000000000000000000000000" type="10" limiting_length="4" id="21">
-      <field_extra>
-        <comment format="text">相談ニーズ小分類Co_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="needsSubSub" uuid="F0030022000000000000000000000000" type="10" limiting_length="120" id="22">
-      <field_extra>
-        <comment format="text">相談ニーズ小分類_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="genderItem" uuid="F0030023000000000000000000000000" type="10" limiting_length="80" id="23">
-      <field_extra>
-        <comment format="text">ジェンダー項目</comment>
-      </field_extra>
-    </field>
-    <field name="responseMainCode" uuid="F0030024000000000000000000000000" type="10" limiting_length="4" id="24">
-      <field_extra>
-        <comment format="text">対応内容大分類Co_Main</comment>
-      </field_extra>
-    </field>
-    <field name="responseMain" uuid="F0030025000000000000000000000000" type="10" limiting_length="80" id="25">
-      <field_extra>
-        <comment format="text">対応内容大分類_Main</comment>
-      </field_extra>
-    </field>
-    <field name="responseSubCode" uuid="F0030026000000000000000000000000" type="10" limiting_length="4" id="26">
-      <field_extra>
-        <comment format="text">対応内容小分類Co_Main</comment>
-      </field_extra>
-    </field>
-    <field name="responseSub" uuid="F0030027000000000000000000000000" type="10" limiting_length="120" id="27">
-      <field_extra>
-        <comment format="text">対応内容小分類_Main</comment>
-      </field_extra>
-    </field>
-    <field name="responseSubMainCode" uuid="F0030028000000000000000000000000" type="10" limiting_length="4" id="28">
-      <field_extra>
-        <comment format="text">対応内容大分類Co_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="responseSubMain" uuid="F0030029000000000000000000000000" type="10" limiting_length="80" id="29">
-      <field_extra>
-        <comment format="text">対応内容大分類_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="responseSubSubCode" uuid="F0030030000000000000000000000000" type="10" limiting_length="4" id="30">
-      <field_extra>
-        <comment format="text">対応内容小分類Co_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="responseSubSub" uuid="F0030031000000000000000000000000" type="10" limiting_length="120" id="31">
-      <field_extra>
-        <comment format="text">対応内容小分類_Sub</comment>
-      </field_extra>
-    </field>
-    <field name="resultCode" uuid="F0030032000000000000000000000000" type="10" limiting_length="4" id="32">
-      <field_extra>
-        <comment format="text">対応結果Co</comment>
-      </field_extra>
-    </field>
-    <field name="result" uuid="F0030033000000000000000000000000" type="10" limiting_length="40" id="33">
-      <field_extra>
-        <comment format="text">対応結果</comment>
-      </field_extra>
-    </field>
-    <field name="otherDate" uuid="F0030034000000000000000000000000" type="8" id="34">
-      <field_extra>
-        <comment format="text">その他日付</comment>
-      </field_extra>
-    </field>
-    <field name="otherTime" uuid="F0030035000000000000000000000000" type="9" id="35">
-      <field_extra>
-        <comment format="text">その他時間</comment>
-      </field_extra>
-    </field>
-    <field name="notes" uuid="F0030036000000000000000000000000" type="14" id="36">
-      <field_extra>
-        <comment format="text">特記事項</comment>
-      </field_extra>
-    </field>
-    <field name="detailNo" uuid="F0030037000000000000000000000000" type="10" limiting_length="8" id="37">
-      <field_extra>
-        <comment format="text">No_detail</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0030001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">相談内容</comment>
-    </table_extra>
-  </table>
-
-  <table name="Messages" uuid="A0040000000000000000000000000000" id="4">
-    <field name="ID" uuid="F0040001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="clientID" uuid="F0040002000000000000000000000000" type="10" limiting_length="20" not_null="true" id="2">
-      <field_extra>
-        <comment format="text">相談者ID（FK → Clients.clientID）</comment>
-      </field_extra>
-    </field>
-    <field name="entryDate" uuid="F0040003000000000000000000000000" type="8" id="3">
-      <field_extra>
-        <comment format="text">入力日</comment>
-      </field_extra>
-    </field>
-    <field name="staffCode" uuid="F0040004000000000000000000000000" type="10" limiting_length="10" id="4">
-      <field_extra>
-        <comment format="text">入力者Co</comment>
-      </field_extra>
-    </field>
-    <field name="staffName" uuid="F0040005000000000000000000000000" type="10" limiting_length="80" id="5">
-      <field_extra>
-        <comment format="text">入力者名</comment>
-      </field_extra>
-    </field>
-    <field name="content" uuid="F0040006000000000000000000000000" type="14" id="6">
-      <field_extra>
-        <comment format="text">内容</comment>
-      </field_extra>
-    </field>
-    <field name="acknowledged" uuid="F0040007000000000000000000000000" type="1" id="7">
-      <field_extra>
-        <comment format="text">伝達チェック</comment>
-      </field_extra>
-    </field>
-    <field name="doneFlag" uuid="F0040008000000000000000000000000" type="1" id="8">
-      <field_extra>
-        <comment format="text">完了フラグ</comment>
-      </field_extra>
-    </field>
-    <field name="doneDate" uuid="F0040009000000000000000000000000" type="8" id="9">
-      <field_extra>
-        <comment format="text">完了日</comment>
-      </field_extra>
-    </field>
-    <field name="doneBy" uuid="F0040010000000000000000000000000" type="10" limiting_length="80" id="10">
-      <field_extra>
-        <comment format="text">完了者</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0040001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">申し送り</comment>
-    </table_extra>
-  </table>
-
-  <table name="Codes" uuid="A0050000000000000000000000000000" id="5">
-    <field name="ID" uuid="F0050001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="category" uuid="F0050002000000000000000000000000" type="10" limiting_length="40" id="2">
-      <field_extra>
-        <comment format="text">項目</comment>
-      </field_extra>
-    </field>
-    <field name="code" uuid="F0050003000000000000000000000000" type="10" limiting_length="4" id="3">
-      <field_extra>
-        <comment format="text">Co</comment>
-      </field_extra>
-    </field>
-    <field name="content" uuid="F0050004000000000000000000000000" type="10" limiting_length="120" id="4">
-      <field_extra>
-        <comment format="text">内容</comment>
-      </field_extra>
-    </field>
-    <field name="note" uuid="F0050005000000000000000000000000" type="14" id="5">
-      <field_extra>
-        <comment format="text">備考</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0050001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">属性コード</comment>
-    </table_extra>
-  </table>
-
-  <table name="Needs" uuid="A0060000000000000000000000000000" id="6">
-    <field name="ID" uuid="F0060001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="mainCode" uuid="F0060002000000000000000000000000" type="10" limiting_length="4" id="2">
-      <field_extra>
-        <comment format="text">大分類Co</comment>
-      </field_extra>
-    </field>
-    <field name="mainLabel" uuid="F0060003000000000000000000000000" type="10" limiting_length="80" id="3">
-      <field_extra>
-        <comment format="text">大分類</comment>
-      </field_extra>
-    </field>
-    <field name="subCode" uuid="F0060004000000000000000000000000" type="10" limiting_length="4" id="4">
-      <field_extra>
-        <comment format="text">小分類Co</comment>
-      </field_extra>
-    </field>
-    <field name="subLabel" uuid="F0060005000000000000000000000000" type="10" limiting_length="120" id="5">
-      <field_extra>
-        <comment format="text">小分類</comment>
-      </field_extra>
-    </field>
-    <field name="description" uuid="F0060006000000000000000000000000" type="14" id="6">
-      <field_extra>
-        <comment format="text">説明</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0060001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">相談ニーズ</comment>
-    </table_extra>
-  </table>
-
-  <table name="Responses" uuid="A0070000000000000000000000000000" id="7">
-    <field name="ID" uuid="F0070001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="mainCode" uuid="F0070002000000000000000000000000" type="10" limiting_length="4" id="2">
-      <field_extra>
-        <comment format="text">大分類Co</comment>
-      </field_extra>
-    </field>
-    <field name="mainLabel" uuid="F0070003000000000000000000000000" type="10" limiting_length="80" id="3">
-      <field_extra>
-        <comment format="text">大分類</comment>
-      </field_extra>
-    </field>
-    <field name="subCode" uuid="F0070004000000000000000000000000" type="10" limiting_length="4" id="4">
-      <field_extra>
-        <comment format="text">小分類Co</comment>
-      </field_extra>
-    </field>
-    <field name="subLabel" uuid="F0070005000000000000000000000000" type="10" limiting_length="120" id="5">
-      <field_extra>
-        <comment format="text">小分類</comment>
-      </field_extra>
-    </field>
-    <field name="description" uuid="F0070006000000000000000000000000" type="14" id="6">
-      <field_extra>
-        <comment format="text">説明</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0070001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">対応</comment>
-    </table_extra>
-  </table>
-
-  <table name="Results" uuid="A0080000000000000000000000000000" id="8">
-    <field name="ID" uuid="F0080001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
-      <field_extra>
-        <comment format="text">主キー</comment>
-      </field_extra>
-    </field>
-    <field name="code" uuid="F0080002000000000000000000000000" type="10" limiting_length="4" id="2">
-      <field_extra>
-        <comment format="text">Co</comment>
-      </field_extra>
-    </field>
-    <field name="label" uuid="F0080003000000000000000000000000" type="10" limiting_length="40" id="3">
-      <field_extra>
-        <comment format="text">内容</comment>
-      </field_extra>
-    </field>
-    <field name="note" uuid="F0080004000000000000000000000000" type="14" id="4">
-      <field_extra>
-        <comment format="text">備考</comment>
-      </field_extra>
-    </field>
-    <primary_key field_name="ID" field_uuid="F0080001000000000000000000000000"/>
-    <table_extra>
-      <comment format="text">対応結果</comment>
-    </table_extra>
-  </table>
-
-  <!-- Relations -->
-  <relation name_Nto1="client" name_1toN="consultations" uuid="D0010000000000000000000000000000"
-    auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
-    <related_field kind="source">
-      <field_ref uuid="F0030002000000000000000000000000" name="clientID">
-        <table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
-      </field_ref>
-    </related_field>
-    <related_field kind="destination">
-      <field_ref uuid="F0020002000000000000000000000000" name="clientID">
-        <table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
-      </field_ref>
-    </related_field>
-  </relation>
-
-  <relation name_Nto1="staff" name_1toN="consultationsOfUser" uuid="D0020000000000000000000000000000"
-    auto_load_Nto1="false" auto_load_1toN="false" integrity="none" state="1">
-    <related_field kind="source">
-      <field_ref uuid="F0030003000000000000000000000000" name="staffCode">
-        <table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
-      </field_ref>
-    </related_field>
-    <related_field kind="destination">
-      <field_ref uuid="F0010002000000000000000000000000" name="userCode">
-        <table_ref uuid="A0010000000000000000000000000000" name="Users"/>
-      </field_ref>
-    </related_field>
-  </relation>
-
-  <relation name_Nto1="client" name_1toN="messages" uuid="D0030000000000000000000000000000"
-    auto_load_Nto1="false" auto_load_1toN="false" integrity="reject" state="1">
-    <related_field kind="source">
-      <field_ref uuid="F0040002000000000000000000000000" name="clientID">
-        <table_ref uuid="A0040000000000000000000000000000" name="Messages"/>
-      </field_ref>
-    </related_field>
-    <related_field kind="destination">
-      <field_ref uuid="F0020002000000000000000000000000" name="clientID">
-        <table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
-      </field_ref>
-    </related_field>
-  </relation>
-
-  <!-- Indexes -->
-  <index kind="regular" unique_keys="true" uuid="C0010001010000000000000000000000" type="7">
-    <field_ref uuid="F0010001000000000000000000000000" name="ID">
-      <table_ref uuid="A0010000000000000000000000000000" name="Users"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0020001010000000000000000000000" type="7">
-    <field_ref uuid="F0020001000000000000000000000000" name="ID">
-      <table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0030001010000000000000000000000" type="7">
-    <field_ref uuid="F0030001000000000000000000000000" name="ID">
-      <table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0040001010000000000000000000000" type="7">
-    <field_ref uuid="F0040001000000000000000000000000" name="ID">
-      <table_ref uuid="A0040000000000000000000000000000" name="Messages"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0050001010000000000000000000000" type="7">
-    <field_ref uuid="F0050001000000000000000000000000" name="ID">
-      <table_ref uuid="A0050000000000000000000000000000" name="Codes"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0060001010000000000000000000000" type="7">
-    <field_ref uuid="F0060001000000000000000000000000" name="ID">
-      <table_ref uuid="A0060000000000000000000000000000" name="Needs"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0070001010000000000000000000000" type="7">
-    <field_ref uuid="F0070001000000000000000000000000" name="ID">
-      <table_ref uuid="A0070000000000000000000000000000" name="Responses"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0080001010000000000000000000000" type="7">
-    <field_ref uuid="F0080001000000000000000000000000" name="ID">
-      <table_ref uuid="A0080000000000000000000000000000" name="Results"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0010002010000000000000000000000" type="1">
-    <field_ref uuid="F0010002000000000000000000000000" name="userCode">
-      <table_ref uuid="A0010000000000000000000000000000" name="Users"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="true" uuid="C0020002010000000000000000000000" type="1">
-    <field_ref uuid="F0020002000000000000000000000000" name="clientID">
-      <table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="false" uuid="C0030002010000000000000000000000" type="3">
-    <field_ref uuid="F0030002000000000000000000000000" name="clientID">
-      <table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="false" uuid="C0030003010000000000000000000000" type="3">
-    <field_ref uuid="F0030003000000000000000000000000" name="staffCode">
-      <table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
-    </field_ref>
-  </index>
-  <index kind="regular" unique_keys="false" uuid="C0040002010000000000000000000000" type="3">
-    <field_ref uuid="F0040002000000000000000000000000" name="clientID">
-      <table_ref uuid="A0040000000000000000000000000000" name="Messages"/>
-    </field_ref>
-  </index>
-  <index kind="keywords" unique_keys="false" uuid="C0030014010000000000000000000000" type="7">
-    <field_ref uuid="F0030014000000000000000000000000" name="content">
-      <table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
-    </field_ref>
-  </index>
-
-  <base_extra>
-    <journal_file journal_file_enabled="true"/>
-  </base_extra>
+<base name="FMP_ConsultRecords" uuid="B0000000000000000000000000000001" collation_locale="ja">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="Users" uuid="A0010000000000000000000000000000" id="1">
+		<field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="userCode" uuid="F0010002000000000000000000000000" type="10" limiting_length="10" unique="true" not_null="true" id="2">
+			<field_extra>
+				<comment format="text">ユーザーCo</comment>
+			</field_extra>
+		</field>
+		<field name="userName" uuid="F0010003000000000000000000000000" type="10" limiting_length="80" id="3">
+			<field_extra>
+				<comment format="text">ユーザー名</comment>
+			</field_extra>
+		</field>
+		<field name="activeFlag" uuid="F0010004000000000000000000000000" type="10" limiting_length="10" id="4">
+			<field_extra>
+				<comment format="text">有効フラグ（有効/無効）</comment>
+			</field_extra>
+		</field>
+		<field name="role" uuid="F0010005000000000000000000000000" type="10" limiting_length="20" id="5">
+			<field_extra>
+				<comment format="text">権限（管理者/一般）</comment>
+			</field_extra>
+		</field>
+		<field name="password" uuid="F0010006000000000000000000000000" type="10" limiting_length="40" id="6">
+			<field_extra>
+				<comment format="text">パスワード</comment>
+			</field_extra>
+		</field>
+		<field name="note" uuid="F0010007000000000000000000000000" type="14" id="7">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">ユーザーマスタ</comment>
+		</table_extra>
+	</table>
+	<table name="Clients" uuid="A0020000000000000000000000000000" id="2">
+		<field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="clientID" uuid="F0020002000000000000000000000000" type="10" limiting_length="20" unique="true" not_null="true" id="2">
+			<field_extra>
+				<comment format="text">相談者ID（M230001 形式）</comment>
+			</field_extra>
+		</field>
+		<field name="fullName" uuid="F0020003000000000000000000000000" type="10" limiting_length="80" id="3">
+			<field_extra>
+				<comment format="text">氏名</comment>
+			</field_extra>
+		</field>
+		<field name="genderCode" uuid="F0020004000000000000000000000000" type="10" limiting_length="4" id="4">
+			<field_extra>
+				<comment format="text">性別Co</comment>
+			</field_extra>
+		</field>
+		<field name="gender" uuid="F0020005000000000000000000000000" type="10" limiting_length="40" id="5">
+			<field_extra>
+				<comment format="text">性別</comment>
+			</field_extra>
+		</field>
+		<field name="ageGroupCode" uuid="F0020006000000000000000000000000" type="10" limiting_length="4" id="6">
+			<field_extra>
+				<comment format="text">年代Co</comment>
+			</field_extra>
+		</field>
+		<field name="ageGroup" uuid="F0020007000000000000000000000000" type="10" limiting_length="40" id="7">
+			<field_extra>
+				<comment format="text">年代</comment>
+			</field_extra>
+		</field>
+		<field name="occupationCode" uuid="F0020008000000000000000000000000" type="10" limiting_length="4" id="8">
+			<field_extra>
+				<comment format="text">職業Co</comment>
+			</field_extra>
+		</field>
+		<field name="occupation" uuid="F0020009000000000000000000000000" type="10" limiting_length="80" id="9">
+			<field_extra>
+				<comment format="text">職業</comment>
+			</field_extra>
+		</field>
+		<field name="residenceCode" uuid="F0020010000000000000000000000000" type="10" limiting_length="4" id="10">
+			<field_extra>
+				<comment format="text">居住地Co</comment>
+			</field_extra>
+		</field>
+		<field name="residence" uuid="F0020011000000000000000000000000" type="10" limiting_length="80" id="11">
+			<field_extra>
+				<comment format="text">居住地</comment>
+			</field_extra>
+		</field>
+		<field name="contact" uuid="F0020012000000000000000000000000" type="10" limiting_length="40" id="12">
+			<field_extra>
+				<comment format="text">連絡先</comment>
+			</field_extra>
+		</field>
+		<field name="maritalStatusCode" uuid="F0020013000000000000000000000000" type="10" limiting_length="4" id="13">
+			<field_extra>
+				<comment format="text">婚姻状況Co</comment>
+			</field_extra>
+		</field>
+		<field name="maritalStatus" uuid="F0020014000000000000000000000000" type="10" limiting_length="40" id="14">
+			<field_extra>
+				<comment format="text">婚姻状況</comment>
+			</field_extra>
+		</field>
+		<field name="familyStatusCode" uuid="F0020015000000000000000000000000" type="10" limiting_length="4" id="15">
+			<field_extra>
+				<comment format="text">家族状況Co</comment>
+			</field_extra>
+		</field>
+		<field name="familyStatus" uuid="F0020016000000000000000000000000" type="10" limiting_length="80" id="16">
+			<field_extra>
+				<comment format="text">家族状況</comment>
+			</field_extra>
+		</field>
+		<field name="fiscalYear" uuid="F0020017000000000000000000000000" type="3" id="17">
+			<field_extra>
+				<comment format="text">年度</comment>
+			</field_extra>
+		</field>
+		<field name="clientNo" uuid="F0020018000000000000000000000000" type="3" id="18">
+			<field_extra>
+				<comment format="text">No（年度内連番）</comment>
+			</field_extra>
+		</field>
+		<field name="status" uuid="F0020019000000000000000000000000" type="10" limiting_length="20" id="19">
+			<field_extra>
+				<comment format="text">ステータス（確定）</comment>
+			</field_extra>
+		</field>
+		<field name="cautionNote" uuid="F0020020000000000000000000000000" type="14" id="20">
+			<field_extra>
+				<comment format="text">注意人物</comment>
+			</field_extra>
+		</field>
+		<field name="attentionFlag" uuid="F0020021000000000000000000000000" type="1" id="21">
+			<field_extra>
+				<comment format="text">要注意</comment>
+			</field_extra>
+		</field>
+		<field name="careNote" uuid="F0020022000000000000000000000000" type="14" id="22">
+			<field_extra>
+				<comment format="text">対応上の配慮</comment>
+			</field_extra>
+		</field>
+		<field name="progressMemo" uuid="F0020023000000000000000000000000" type="14" id="23">
+			<field_extra>
+				<comment format="text">進捗メモ</comment>
+			</field_extra>
+		</field>
+		<field name="urgency" uuid="F0020024000000000000000000000000" type="10" limiting_length="10" id="24">
+			<field_extra>
+				<comment format="text">緊急度（高/中/低）</comment>
+			</field_extra>
+		</field>
+		<field name="lastConsultDate" uuid="F0020025000000000000000000000000" type="8" id="25">
+			<field_extra>
+				<comment format="text">最終相談日（保存時に更新）</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">相談者属性マスタ</comment>
+		</table_extra>
+	</table>
+	<table name="Consultations" uuid="A0030000000000000000000000000000" id="3">
+		<field name="ID" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="clientID" uuid="F0030002000000000000000000000000" type="10" limiting_length="20" not_null="true" id="2">
+			<field_extra>
+				<comment format="text">相談者ID（FK → Clients.clientID）</comment>
+			</field_extra>
+		</field>
+		<field name="staffCode" uuid="F0030003000000000000000000000000" type="10" limiting_length="10" id="3">
+			<field_extra>
+				<comment format="text">担当者Co（FK → Users.userCode）</comment>
+			</field_extra>
+		</field>
+		<field name="staffName" uuid="F0030004000000000000000000000000" type="10" limiting_length="80" id="4">
+			<field_extra>
+				<comment format="text">担当者名</comment>
+			</field_extra>
+		</field>
+		<field name="formCode" uuid="F0030005000000000000000000000000" type="10" limiting_length="4" id="5">
+			<field_extra>
+				<comment format="text">形態Co</comment>
+			</field_extra>
+		</field>
+		<field name="form" uuid="F0030006000000000000000000000000" type="10" limiting_length="40" id="6">
+			<field_extra>
+				<comment format="text">形態</comment>
+			</field_extra>
+		</field>
+		<field name="consultDate" uuid="F0030007000000000000000000000000" type="8" id="7">
+			<field_extra>
+				<comment format="text">相談日</comment>
+			</field_extra>
+		</field>
+		<field name="timeFrom" uuid="F0030008000000000000000000000000" type="9" id="8">
+			<field_extra>
+				<comment format="text">相談時間From</comment>
+			</field_extra>
+		</field>
+		<field name="timeTo" uuid="F0030009000000000000000000000000" type="9" id="9">
+			<field_extra>
+				<comment format="text">相談時間To</comment>
+			</field_extra>
+		</field>
+		<field name="visitCountCode" uuid="F0030010000000000000000000000000" type="10" limiting_length="4" id="10">
+			<field_extra>
+				<comment format="text">相談回数Co</comment>
+			</field_extra>
+		</field>
+		<field name="visitCount" uuid="F0030011000000000000000000000000" type="10" limiting_length="20" id="11">
+			<field_extra>
+				<comment format="text">相談回数</comment>
+			</field_extra>
+		</field>
+		<field name="routeCode" uuid="F0030012000000000000000000000000" type="10" limiting_length="4" id="12">
+			<field_extra>
+				<comment format="text">相談経路Co</comment>
+			</field_extra>
+		</field>
+		<field name="route" uuid="F0030013000000000000000000000000" type="10" limiting_length="80" id="13">
+			<field_extra>
+				<comment format="text">相談経路</comment>
+			</field_extra>
+		</field>
+		<field name="content" uuid="F0030014000000000000000000000000" type="14" id="14">
+			<field_extra>
+				<comment format="text">相談内容</comment>
+			</field_extra>
+		</field>
+		<field name="needsMainCode" uuid="F0030015000000000000000000000000" type="10" limiting_length="4" id="15">
+			<field_extra>
+				<comment format="text">相談ニーズ大分類Co_Main</comment>
+			</field_extra>
+		</field>
+		<field name="needsMain" uuid="F0030016000000000000000000000000" type="10" limiting_length="80" id="16">
+			<field_extra>
+				<comment format="text">相談ニーズ大分類_Main</comment>
+			</field_extra>
+		</field>
+		<field name="needsSubCode" uuid="F0030017000000000000000000000000" type="10" limiting_length="4" id="17">
+			<field_extra>
+				<comment format="text">相談ニーズ小分類Co_Main</comment>
+			</field_extra>
+		</field>
+		<field name="needsSub" uuid="F0030018000000000000000000000000" type="10" limiting_length="120" id="18">
+			<field_extra>
+				<comment format="text">相談ニーズ小分類_Main</comment>
+			</field_extra>
+		</field>
+		<field name="needsSubMainCode" uuid="F0030019000000000000000000000000" type="10" limiting_length="4" id="19">
+			<field_extra>
+				<comment format="text">相談ニーズ大分類Co_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="needsSubMain" uuid="F0030020000000000000000000000000" type="10" limiting_length="80" id="20">
+			<field_extra>
+				<comment format="text">相談ニーズ大分類_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="needsSubSubCode" uuid="F0030021000000000000000000000000" type="10" limiting_length="4" id="21">
+			<field_extra>
+				<comment format="text">相談ニーズ小分類Co_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="needsSubSub" uuid="F0030022000000000000000000000000" type="10" limiting_length="120" id="22">
+			<field_extra>
+				<comment format="text">相談ニーズ小分類_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="genderItem" uuid="F0030023000000000000000000000000" type="10" limiting_length="80" id="23">
+			<field_extra>
+				<comment format="text">ジェンダー項目</comment>
+			</field_extra>
+		</field>
+		<field name="responseMainCode" uuid="F0030024000000000000000000000000" type="10" limiting_length="4" id="24">
+			<field_extra>
+				<comment format="text">対応内容大分類Co_Main</comment>
+			</field_extra>
+		</field>
+		<field name="responseMain" uuid="F0030025000000000000000000000000" type="10" limiting_length="80" id="25">
+			<field_extra>
+				<comment format="text">対応内容大分類_Main</comment>
+			</field_extra>
+		</field>
+		<field name="responseSubCode" uuid="F0030026000000000000000000000000" type="10" limiting_length="4" id="26">
+			<field_extra>
+				<comment format="text">対応内容小分類Co_Main</comment>
+			</field_extra>
+		</field>
+		<field name="responseSub" uuid="F0030027000000000000000000000000" type="10" limiting_length="120" id="27">
+			<field_extra>
+				<comment format="text">対応内容小分類_Main</comment>
+			</field_extra>
+		</field>
+		<field name="responseSubMainCode" uuid="F0030028000000000000000000000000" type="10" limiting_length="4" id="28">
+			<field_extra>
+				<comment format="text">対応内容大分類Co_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="responseSubMain" uuid="F0030029000000000000000000000000" type="10" limiting_length="80" id="29">
+			<field_extra>
+				<comment format="text">対応内容大分類_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="responseSubSubCode" uuid="F0030030000000000000000000000000" type="10" limiting_length="4" id="30">
+			<field_extra>
+				<comment format="text">対応内容小分類Co_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="responseSubSub" uuid="F0030031000000000000000000000000" type="10" limiting_length="120" id="31">
+			<field_extra>
+				<comment format="text">対応内容小分類_Sub</comment>
+			</field_extra>
+		</field>
+		<field name="resultCode" uuid="F0030032000000000000000000000000" type="10" limiting_length="4" id="32">
+			<field_extra>
+				<comment format="text">対応結果Co</comment>
+			</field_extra>
+		</field>
+		<field name="result" uuid="F0030033000000000000000000000000" type="10" limiting_length="40" id="33">
+			<field_extra>
+				<comment format="text">対応結果</comment>
+			</field_extra>
+		</field>
+		<field name="otherDate" uuid="F0030034000000000000000000000000" type="8" id="34">
+			<field_extra>
+				<comment format="text">その他日付</comment>
+			</field_extra>
+		</field>
+		<field name="otherTime" uuid="F0030035000000000000000000000000" type="9" id="35">
+			<field_extra>
+				<comment format="text">その他時間</comment>
+			</field_extra>
+		</field>
+		<field name="notes" uuid="F0030036000000000000000000000000" type="14" id="36">
+			<field_extra>
+				<comment format="text">特記事項</comment>
+			</field_extra>
+		</field>
+		<field name="detailNo" uuid="F0030037000000000000000000000000" type="10" limiting_length="8" id="37">
+			<field_extra>
+				<comment format="text">No_detail</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0030001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">相談内容</comment>
+		</table_extra>
+	</table>
+	<table name="Messages" uuid="A0040000000000000000000000000000" id="4">
+		<field name="ID" uuid="F0040001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="clientID" uuid="F0040002000000000000000000000000" type="10" limiting_length="20" not_null="true" id="2">
+			<field_extra>
+				<comment format="text">相談者ID（FK → Clients.clientID）</comment>
+			</field_extra>
+		</field>
+		<field name="entryDate" uuid="F0040003000000000000000000000000" type="8" id="3">
+			<field_extra>
+				<comment format="text">入力日</comment>
+			</field_extra>
+		</field>
+		<field name="staffCode" uuid="F0040004000000000000000000000000" type="10" limiting_length="10" id="4">
+			<field_extra>
+				<comment format="text">入力者Co</comment>
+			</field_extra>
+		</field>
+		<field name="staffName" uuid="F0040005000000000000000000000000" type="10" limiting_length="80" id="5">
+			<field_extra>
+				<comment format="text">入力者名</comment>
+			</field_extra>
+		</field>
+		<field name="content" uuid="F0040006000000000000000000000000" type="14" id="6">
+			<field_extra>
+				<comment format="text">内容</comment>
+			</field_extra>
+		</field>
+		<field name="acknowledged" uuid="F0040007000000000000000000000000" type="1" id="7">
+			<field_extra>
+				<comment format="text">伝達チェック</comment>
+			</field_extra>
+		</field>
+		<field name="doneFlag" uuid="F0040008000000000000000000000000" type="1" id="8">
+			<field_extra>
+				<comment format="text">完了フラグ</comment>
+			</field_extra>
+		</field>
+		<field name="doneDate" uuid="F0040009000000000000000000000000" type="8" id="9">
+			<field_extra>
+				<comment format="text">完了日</comment>
+			</field_extra>
+		</field>
+		<field name="doneBy" uuid="F0040010000000000000000000000000" type="10" limiting_length="80" id="10">
+			<field_extra>
+				<comment format="text">完了者</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0040001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">申し送り</comment>
+		</table_extra>
+	</table>
+	<table name="Codes" uuid="A0050000000000000000000000000000" id="5">
+		<field name="ID" uuid="F0050001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="category" uuid="F0050002000000000000000000000000" type="10" limiting_length="40" id="2">
+			<field_extra>
+				<comment format="text">項目</comment>
+			</field_extra>
+		</field>
+		<field name="code" uuid="F0050003000000000000000000000000" type="10" limiting_length="4" id="3">
+			<field_extra>
+				<comment format="text">Co</comment>
+			</field_extra>
+		</field>
+		<field name="content" uuid="F0050004000000000000000000000000" type="10" limiting_length="120" id="4">
+			<field_extra>
+				<comment format="text">内容</comment>
+			</field_extra>
+		</field>
+		<field name="note" uuid="F0050005000000000000000000000000" type="14" id="5">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0050001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">属性コード</comment>
+		</table_extra>
+	</table>
+	<table name="Needs" uuid="A0060000000000000000000000000000" id="6">
+		<field name="ID" uuid="F0060001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="mainCode" uuid="F0060002000000000000000000000000" type="10" limiting_length="4" id="2">
+			<field_extra>
+				<comment format="text">大分類Co</comment>
+			</field_extra>
+		</field>
+		<field name="mainLabel" uuid="F0060003000000000000000000000000" type="10" limiting_length="80" id="3">
+			<field_extra>
+				<comment format="text">大分類</comment>
+			</field_extra>
+		</field>
+		<field name="subCode" uuid="F0060004000000000000000000000000" type="10" limiting_length="4" id="4">
+			<field_extra>
+				<comment format="text">小分類Co</comment>
+			</field_extra>
+		</field>
+		<field name="subLabel" uuid="F0060005000000000000000000000000" type="10" limiting_length="120" id="5">
+			<field_extra>
+				<comment format="text">小分類</comment>
+			</field_extra>
+		</field>
+		<field name="description" uuid="F0060006000000000000000000000000" type="14" id="6">
+			<field_extra>
+				<comment format="text">説明</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0060001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">相談ニーズ</comment>
+		</table_extra>
+	</table>
+	<table name="Responses" uuid="A0070000000000000000000000000000" id="7">
+		<field name="ID" uuid="F0070001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="mainCode" uuid="F0070002000000000000000000000000" type="10" limiting_length="4" id="2">
+			<field_extra>
+				<comment format="text">大分類Co</comment>
+			</field_extra>
+		</field>
+		<field name="mainLabel" uuid="F0070003000000000000000000000000" type="10" limiting_length="80" id="3">
+			<field_extra>
+				<comment format="text">大分類</comment>
+			</field_extra>
+		</field>
+		<field name="subCode" uuid="F0070004000000000000000000000000" type="10" limiting_length="4" id="4">
+			<field_extra>
+				<comment format="text">小分類Co</comment>
+			</field_extra>
+		</field>
+		<field name="subLabel" uuid="F0070005000000000000000000000000" type="10" limiting_length="120" id="5">
+			<field_extra>
+				<comment format="text">小分類</comment>
+			</field_extra>
+		</field>
+		<field name="description" uuid="F0070006000000000000000000000000" type="14" id="6">
+			<field_extra>
+				<comment format="text">説明</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0070001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">対応</comment>
+		</table_extra>
+	</table>
+	<table name="Results" uuid="A0080000000000000000000000000000" id="8">
+		<field name="ID" uuid="F0080001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1">
+			<field_extra>
+				<comment format="text">主キー</comment>
+			</field_extra>
+		</field>
+		<field name="code" uuid="F0080002000000000000000000000000" type="10" limiting_length="4" id="2">
+			<field_extra>
+				<comment format="text">Co</comment>
+			</field_extra>
+		</field>
+		<field name="label" uuid="F0080003000000000000000000000000" type="10" limiting_length="40" id="3">
+			<field_extra>
+				<comment format="text">内容</comment>
+			</field_extra>
+		</field>
+		<field name="note" uuid="F0080004000000000000000000000000" type="14" id="4">
+			<field_extra>
+				<comment format="text">備考</comment>
+			</field_extra>
+		</field>
+		<primary_key field_name="ID" field_uuid="F0080001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">対応結果</comment>
+		</table_extra>
+	</table>
+	<relation uuid="D0010000000000000000000000000000" name_Nto1="client" name_1toN="consultations" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0030002000000000000000000000000" name="clientID">
+				<table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020002000000000000000000000000" name="clientID">
+				<table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0020000000000000000000000000000" name_Nto1="staff" name_1toN="consultationsOfUser" state="1">
+		<related_field kind="source">
+			<field_ref uuid="F0030003000000000000000000000000" name="staffCode">
+				<table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010002000000000000000000000000" name="userCode">
+				<table_ref uuid="A0010000000000000000000000000000" name="Users"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0030000000000000000000000000000" name_Nto1="client" name_1toN="messages" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0040002000000000000000000000000" name="clientID">
+				<table_ref uuid="A0040000000000000000000000000000" name="Messages"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020002000000000000000000000000" name="clientID">
+				<table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="C0010001010000000000000000000000" type="7">
+		<field_ref uuid="F0010001000000000000000000000000" name="ID">
+			<table_ref uuid="A0010000000000000000000000000000" name="Users"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0010002010000000000000000000000" type="1">
+		<field_ref uuid="F0010002000000000000000000000000" name="userCode">
+			<table_ref uuid="A0010000000000000000000000000000" name="Users"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001010000000000000000000000" type="7">
+		<field_ref uuid="F0020001000000000000000000000000" name="ID">
+			<table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020002010000000000000000000000" type="1">
+		<field_ref uuid="F0020002000000000000000000000000" name="clientID">
+			<table_ref uuid="A0020000000000000000000000000000" name="Clients"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030001010000000000000000000000" type="7">
+		<field_ref uuid="F0030001000000000000000000000000" name="ID">
+			<table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0030002010000000000000000000000" type="3">
+		<field_ref uuid="F0030002000000000000000000000000" name="clientID">
+			<table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0030003010000000000000000000000" type="3">
+		<field_ref uuid="F0030003000000000000000000000000" name="staffCode">
+			<table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
+		</field_ref>
+	</index>
+	<index kind="keywords" uuid="C0030014010000000000000000000000" type="7">
+		<field_ref uuid="F0030014000000000000000000000000" name="content">
+			<table_ref uuid="A0030000000000000000000000000000" name="Consultations"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0040001010000000000000000000000" type="7">
+		<field_ref uuid="F0040001000000000000000000000000" name="ID">
+			<table_ref uuid="A0040000000000000000000000000000" name="Messages"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0040002010000000000000000000000" type="3">
+		<field_ref uuid="F0040002000000000000000000000000" name="clientID">
+			<table_ref uuid="A0040000000000000000000000000000" name="Messages"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0050001010000000000000000000000" type="7">
+		<field_ref uuid="F0050001000000000000000000000000" name="ID">
+			<table_ref uuid="A0050000000000000000000000000000" name="Codes"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0060001010000000000000000000000" type="7">
+		<field_ref uuid="F0060001000000000000000000000000" name="ID">
+			<table_ref uuid="A0060000000000000000000000000000" name="Needs"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0070001010000000000000000000000" type="7">
+		<field_ref uuid="F0070001000000000000000000000000" name="ID">
+			<table_ref uuid="A0070000000000000000000000000000" name="Responses"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0080001010000000000000000000000" type="7">
+		<field_ref uuid="F0080001000000000000000000000000" name="ID">
+			<table_ref uuid="A0080000000000000000000000000000" name="Results"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="true"/>
+	</base_extra>
 </base>

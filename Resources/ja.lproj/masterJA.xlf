@@ -12,7 +12,7 @@
 			</trans-unit>
 			<trans-unit id="MasterList_ColCode" resname="MasterList_ColCode">
 				<source>Code</source>
-				<target>Co</target>
+				<target>コード</target>
 			</trans-unit>
 			<trans-unit id="MasterList_ColContent" resname="MasterList_ColContent">
 				<source>Content</source>
@@ -21,6 +21,10 @@
 			<trans-unit id="MasterList_ColNote" resname="MasterList_ColNote">
 				<source>Note</source>
 				<target>備考</target>
+			</trans-unit>
+			<trans-unit id="MasterList_All" resname="MasterList_All">
+				<source>All categories</source>
+				<target>すべての項目</target>
 			</trans-unit>
 		</body>
 	</file>
