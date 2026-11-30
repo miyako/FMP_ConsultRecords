@@ -64,6 +64,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},
@@ -87,6 +88,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},
@@ -110,6 +112,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},
@@ -133,6 +136,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},
@@ -156,6 +160,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},
@@ -179,6 +184,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},
@@ -202,6 +208,7 @@
 					"width": 405,
 					"height": 18,
 					"enterable": false,
+					"multiline": "no",
 					"stroke": "#000000",
 					"fill": "#FFFFFF"
 				},

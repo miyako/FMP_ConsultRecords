@@ -70,7 +70,8 @@
 					"top": 108,
 					"width": 220,
 					"height": 22,
-					"enterable": true
+					"enterable": true,
+					"multiline": "no"
 				},
 				"lblPass": {
 					"type": "text",
@@ -90,7 +91,8 @@
 					"width": 220,
 					"height": 22,
 					"enterable": true,
-					"fontFamily": "%password"
+					"fontFamily": "%password",
+					"multiline": "no"
 				},
 				"btnLogin": {
 					"type": "button",

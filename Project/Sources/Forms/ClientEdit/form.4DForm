@@ -49,7 +49,8 @@
 					"top": 18,
 					"width": 160,
 					"height": 24,
-					"enterable": true
+					"enterable": true,
+					"multiline": "no"
 				},
 				"lblName": {
 					"type": "text",
@@ -68,7 +69,8 @@
 					"top": 52,
 					"width": 300,
 					"height": 24,
-					"enterable": true
+					"enterable": true,
+					"multiline": "no"
 				},
 				"lblGender": {
 					"type": "text",
@@ -159,7 +161,8 @@
 					"top": 188,
 					"width": 300,
 					"height": 24,
-					"enterable": true
+					"enterable": true,
+					"multiline": "no"
 				},
 				"lblMarital": {
 					"type": "text",

@@ -73,6 +73,10 @@ def input(name, x, y, w, h, source, hint="text", placeholder=None, enterable=Tru
         o["placeholder"] = placeholder
     if multiline:
         o["multiline"] = "yes"
+    else:
+        # explicit "no": the default lets Return insert a line break, which
+        # wraps single-line fields such as the list search boxes
+        o["multiline"] = "no"
     if wordwrap:
         o["wordwrap"] = "normal"
     if date_format:
