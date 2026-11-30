@@ -1,6 +1,5 @@
 //%attributes = {"lang":"en"} comment added and reserved by 4D.
 // Print one consultation record to PDF under the database folder.
-// Print layer requires full 4D (tool4d cannot drive printing).
 #DECLARE($entity : 4D.Entity)
 If ($entity = Null)
 	ALERT(Localized string("AlertSelectRecord"))
@@ -10,10 +9,14 @@ End if
 var $file : 4D.File
 $file := Folder(fk database folder).file("Consultation_" + String($entity.ID) + ".pdf")
 $file.parent.create()
+If ($file.exists)
+	$file.remove()  // so the poll below cannot mistake a stale export for success
+End if
 
 // Destination must be set before the print job opens (error 1009 otherwise).
 SET PRINT OPTION(Destination option; 3; $file.platformPath)
 
+OPEN PRINTING JOB
 FORM LOAD("ConsultPrint")
 Form.prtClient := $entity.clientID + " " + $entity.client.fullName
 Form.prtDate := String($entity.consultDate)
@@ -28,10 +31,12 @@ Form.prtNotes := $entity.notes
 var $height : Integer
 $height := Print form("ConsultPrint"; Form detail)
 FORM UNLOAD
+CLOSE PRINTING JOB
 
-// Print jobs are non-blocking since 20 R4: poll for the file.
+// With an explicit print job the PDF is complete when CLOSE PRINTING JOB
+// returns (measured on 21.2 LTS); keep a short poll as a safety net.
 var $i : Integer
-For ($i; 1; 50)
+For ($i; 1; 30)
 	If ($file.exists) && ($file.size > 1000)
 		ALERT(Replace string(Localized string("AlertPDFDone"); "{1}"; $file.platformPath))
 		return
