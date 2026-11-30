@@ -506,11 +506,6 @@
   ],
   "alerts": [
     [
-      "AlertPDFDone",
-      "PDF written to {1}",
-      "PDFを出力しました: {1}"
-    ],
-    [
       "AlertPDFFailed",
       "PDF export failed.",
       "PDF出力に失敗しました。"

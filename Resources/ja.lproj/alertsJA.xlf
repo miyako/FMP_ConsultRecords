@@ -2,10 +2,6 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
 	<file datatype="plaintext" original="alerts" source-language="en" target-language="ja">
 		<body>
-			<trans-unit id="AlertPDFDone" resname="AlertPDFDone">
-				<source>PDF written to {1}</source>
-				<target>PDFを出力しました: {1}</target>
-			</trans-unit>
 			<trans-unit id="AlertPDFFailed" resname="AlertPDFFailed">
 				<source>PDF export failed.</source>
 				<target>PDF出力に失敗しました。</target>

@@ -38,7 +38,8 @@ CLOSE PRINTING JOB
 var $i : Integer
 For ($i; 1; 30)
 	If ($file.exists) && ($file.size > 1000)
-		ALERT(Replace string(Localized string("AlertPDFDone"); "{1}"; $file.platformPath))
+		// hand the generated PDF to the system viewer instead of an alert
+		OPEN URL($file.platformPath)
 		return
 	End if
 	DELAY PROCESS(Current process; 10)
